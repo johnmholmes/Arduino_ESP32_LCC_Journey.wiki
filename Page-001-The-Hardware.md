@@ -27,4 +27,5 @@ The pins used for the CAN MCP2515 are as follows
 
 ![mcp2515](https://github.com/user-attachments/assets/ab8688b0-e6f4-4332-b23f-a52b0dbe9827)
 
-[MCP LCC dia.odg](https://github.com/user-attachments/files/17439503/MCP.LCC.dia.odg)
+![mcp2515](https://github.com/user-attachments/assets/738f009c-dca1-49b4-85f1-fc7d685bde4b)
+
