@@ -25,3 +25,4 @@ The pins used for the CAN MCP2515 are as follows
 - It will require a 5v pin
 - it will require a ground pin
 
+![mcp2515](https://github.com/user-attachments/assets/ab8688b0-e6f4-4332-b23f-a52b0dbe9827)
