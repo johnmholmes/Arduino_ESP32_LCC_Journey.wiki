@@ -7,7 +7,7 @@ Welcome to the Arduino LCC Journey wiki I first started to look into using OpenL
 
 ### Goal For The First Project
 
-In October 2024 I reached out to David again with a suggestion for an Arduino Nano sketch that would control 2 servos and give me access to 8 input or outputs. After a day or so David came back with a proposed sketch, which would do what I needed.
+In October 2024 I reached out to David again with a suggestion for an Arduino Nano sketch that would control 2 servos and give me access to 8 input or outputs. After a day or so David came back with a proposed sketch, which would do what I needed. REF [here ](https://github.com/openlcb/OpenLCB_Single_Thread)
 
 - Initial test showed a couple of bugs which would need to be ironed out.
 - These got sorted, and I have been able to do some more testing of the module.
