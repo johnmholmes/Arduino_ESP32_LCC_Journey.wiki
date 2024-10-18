@@ -15,3 +15,13 @@ I will be using the following items for this series.
 
 ### Connecting Arduino & Can module
 
+The pins used for the CAN MCP2515 are as follows
+
+- Pin 3 interrupts
+- Pin 10 CS SS (Slave Select) (used to select the slave device, also known as CS or Chip Select)
+- Pin 11 SI MOSI (Master Out Slave In)
+- Pin 12 SO MISO (Master In Slave Out)
+- Pin 13 SCK SCK (Serial Clock)
+- It will require a 5v pin
+- it will require a ground pin
+
