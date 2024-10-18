@@ -26,3 +26,7 @@ The pins used for the CAN MCP2515 are as follows
 - it will require a ground pin
 
 ![mcp2515](https://github.com/user-attachments/assets/ab8688b0-e6f4-4332-b23f-a52b0dbe9827)
+
+This diagram was the way it was wired for my other projects however we need to move the Interrupt to pin 3 for this to work with our new sketch.
+
+![Screenshot 2024-01-14 204600](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/442db2ef-0728-4a93-8b8d-ca362ac17d92)
