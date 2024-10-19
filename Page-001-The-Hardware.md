@@ -35,3 +35,9 @@ The MCP2515 module use [SPI](https://docs.arduino.cc/learn/communication/spi/) t
 ![mcp2515](https://github.com/user-attachments/assets/738f009c-dca1-49b4-85f1-fc7d685bde4b)
 
 ![canusb4_john](https://github.com/user-attachments/assets/8965b086-1c84-4e05-8b5a-6a34f8e0d89f)
+
+### MCP2515 Module Datasheets
+
+MCP2515 Microchip [Datasheet](https://grobotronics.com/images/companies/1/MCP2515.pdf?1574684123509)
+
+TJA1050 [Datasheet](https://grobotronics.com/images/companies/1/TJA1050.pdf?1574684188594)
