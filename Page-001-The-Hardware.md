@@ -4,7 +4,7 @@ Page Updated 19/10/24
 
 I will be using the following items for this series.
 
-- Arduino Nano clone ATmega328.
+- Arduino Nano clone ATmega328 the [datasheet](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
 - Arduino Nano sensor shield.
 - MCP2515 Can module.
 - 2 SG90 servos.
