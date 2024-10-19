@@ -8,3 +8,20 @@ This sketch which is available from the OpenLCB_Single_Thread library manager. T
 
 - One word of caution the version here has been edited to work with my setup.
 - An updated version will be made available when David is happy with it.
+
+### Hardware wiring
+
+This diagram shows the current pins and the wire colours suggestion only.
+
+![Screenshot 2024-10-19 153206](https://github.com/user-attachments/assets/057ddcf5-01f5-4f49-b207-33cceb1d0016)
+
+### Diodes
+
+Depending on the type of diodes you use it is important to ensure the current draw is kept below 20 milliamps, this is done with a current limiting resistor of the correct value.
+
+### Relays
+
+If you want to use a relay it will need to a suitable relay module which is capable of being driven by 5 volt logic, with opto isolation
+
+![Screenshot 2024-10-19 153840](https://github.com/user-attachments/assets/d391400a-a950-4f82-8fb5-452bc93afc26)
+
