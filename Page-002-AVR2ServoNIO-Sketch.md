@@ -41,6 +41,24 @@ If you want to use a relay it will need to a suitable relay module which is capa
 
 The Arduino pins can only sink a limited amount of current so ensure you understand these limits before doing so.
 
+#### Switch / Push buttons
 
+You have the option to use the Arduino weak pull up resistors to hole the output pin at approximately 5 volts, and when you ground out the input pin this will cause the module to send out an event. You can use toggle switches or momentary push buttons, depending on what you are trying to control.
 
+#### Infrared Senor
 
+I often use these modules for spot detection on my layout already. 
+
+![Screenshot 2024-10-19 202100](https://github.com/user-attachments/assets/8b86e15c-88a4-443e-8b27-dc2175d10a4f)
+
+#### Current detectors
+
+I use the MERG DTC2 kits for block detection on my layout these will work well with this module.
+
+![Screenshot 2024-10-19 202403](https://github.com/user-attachments/assets/b230fa1a-073a-4045-a3ef-a3f01ac7e6a4)
+
+#### Diode Drop Detection
+
+I have also been testing this kit from MERG for block detection.
+
+![Screenshot 2024-10-19 202640](https://github.com/user-attachments/assets/d056eecb-2302-4802-965b-71611749ec47)
