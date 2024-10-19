@@ -15,7 +15,11 @@ This diagram shows the current pins and the wire colours suggestion only.
 
 ![Screenshot 2024-10-19 153206](https://github.com/user-attachments/assets/057ddcf5-01f5-4f49-b207-33cceb1d0016)
 
-### Diodes
+### Outputs
+
+The Arduino Nano is capable of very small amount of current drain from its pins so care must be taken by the user not to go over its limits. Read the data sheet to avoid damaging your Arduino.
+
+#### Diodes
 
 Depending on the type of diodes you use it is important to ensure the current draw is kept below 20 milliamps, this is done with a current limiting resistor of the correct value.
 
@@ -25,3 +29,4 @@ If you want to use a relay it will need to a suitable relay module which is capa
 
 ![Screenshot 2024-10-19 153840](https://github.com/user-attachments/assets/d391400a-a950-4f82-8fb5-452bc93afc26)
 
+####Inputs
