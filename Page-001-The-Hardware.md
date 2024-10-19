@@ -27,6 +27,7 @@ The pins used for the CAN MCP2515 are as follows
 - it will require a ground pin
 - Pins 4,5,6,7,A0,A1,A2,A3 are used for input & outputs
 - Pins A4, & A5 are used for servos
+- Pins 0,1,2,A6, & A7 are not used in this series.
 
 
 ![mcp2515](https://github.com/user-attachments/assets/ab8688b0-e6f4-4332-b23f-a52b0dbe9827)
