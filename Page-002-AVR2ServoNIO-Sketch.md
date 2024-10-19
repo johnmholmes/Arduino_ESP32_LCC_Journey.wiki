@@ -9,6 +9,10 @@ This sketch which is available from the OpenLCB_Single_Thread library manager. T
 - One word of caution the version here has been edited to work with my setup.
 - An updated version will be made available when David is happy with it.
 
+### Arduino Nano Datasheet
+
+This is the link to the [datasheet](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
+
 ### Hardware wiring
 
 This diagram shows the current pins and the wire colours suggestion only.
