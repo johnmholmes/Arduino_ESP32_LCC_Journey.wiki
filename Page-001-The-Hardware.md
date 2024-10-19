@@ -16,7 +16,7 @@ I will be using the following items for this series.
 
 ### Connecting Arduino & Can module
 
-The MCP2515 module use [SPI]https://docs.arduino.cc/learn/communication/spi/) to communicate with the Arduino Nano.
+The MCP2515 module use [SPI](https://docs.arduino.cc/learn/communication/spi/) to communicate with the Arduino Nano.
 
 - Pin 3 interrupts
 - Pin 10 CS SS (Slave Select) (used to select the slave device, also known as CS or Chip Select)
