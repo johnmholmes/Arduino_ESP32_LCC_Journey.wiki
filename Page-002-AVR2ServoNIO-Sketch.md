@@ -21,7 +21,7 @@ This diagram shows the current pins and the wire colours suggestion only.
 
 ### Outputs
 
-The Arduino Nano is capable of very small amount of current drain from its pins so care must be taken by the user not to go over its limits. Read the data sheet to avoid damaging your Arduino.
+The Arduino Nano is capable of very small amount of current drain from its pins so care must be taken by the user not to go over its limits. Read the datasheet to avoid damaging your Arduino.
 
 #### Diodes
 
