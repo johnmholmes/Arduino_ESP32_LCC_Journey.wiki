@@ -12,8 +12,9 @@ In October 2024 I reached out to David again with a suggestion for an Arduino Na
 
 This repository is to allow me to work with David, to document it use and to allow us to debug the example before the next official release.
 
-- Initial test showed a couple of bugs which would need to be ironed out.
-- These got sorted, and I have been able to do some more testing of the module.
-- I needed to learn how to work with JMRI module configuration.
-- Another bug was found in the sketch which effected the inputs. This got resolved the next day by David.
-- The plan is to make the sketch available for the MERG Arduino CAN shield, although I will not be testing this myself.
+- Initial test showed a couple of minor bugs which would need to be ironed out. (Completed)
+- I needed to learn how to work with JMRI module configuration. (Progressing)
+- Another bug was found in the sketch which effected the inputs. (Fixed)
+- The plan is to make the sketch available for the MERG Arduino CAN shield, It has certain pins allocated for different use.
+- Possible changes to the user interface to use sliders for the servo.
+- Possibly getting the slider to change the servo on the fly.
