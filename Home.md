@@ -1,5 +1,7 @@
 ### Introduction
 
+Updated 19/10/24
+
 Welcome to the Arduino LCC Journey wiki I first started to look into using OpenLCB in April 2024, after discovering the examples in the Arduino IDE library manager.
 - This was first documented in April 2024 in a short YouTube Video [here](https://youtu.be/L0j-5W70RMw). This gave the reason for looking at LCC as a possible LCB improvement for my Arduino based layout.
 - The sketch I had shown in this video has since been removed as it had issues. 
