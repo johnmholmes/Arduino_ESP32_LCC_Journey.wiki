@@ -12,7 +12,7 @@ I will be using the following items for this series.
 - 330 ohm resistors.
 - Various button, or toggle switches.
 - Dupont connectors.
-- MERG CANUSB4 available [from](https://merg.org.uk/resources/cbus)
+- [MERG](https://merg.org.uk/resources/cbus) CANUSB4 
 
 ### Connecting Arduino & Can module
 
