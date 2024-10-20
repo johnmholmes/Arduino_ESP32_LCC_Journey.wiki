@@ -15,5 +15,13 @@ I have registered and I have my own unique node numbers from [OpenLCB](https://o
 
 in my case my value range is 5,1,1,1,0x8E,* which will give me potentially 255 node Ids.
 
+### Reset EEPROM
 
+This section of code will need to be changed after initial uploading of the sketch to the Arduino Nano.
+
+- /* To Force Reset EEPROM to Factory Defaults set this value t0 1, else 0.
+   Need to do this at least once. (On first setup of any module set to 1 upload and 
+  then change to 0 JH)
+*/
+- #define RESET_TO_FACTORY_DEFAULTS 1 // Set to 0 
 
