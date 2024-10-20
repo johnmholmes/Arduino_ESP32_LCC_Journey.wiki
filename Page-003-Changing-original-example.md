@@ -2,7 +2,7 @@ Page updated 20/10/24
 
 ### Introduction
 
-To work with this version of the sketch a number of lines will need to be changed to make it work from the original library version. Some of these change may get merged into the original library in the future.
+I would recommend that you copy my version and over write the example version from the IDE library example. By doing this you would only need to make two changes to the sketch, to make extra modules for yourself.
 
 ### Node ID
 
