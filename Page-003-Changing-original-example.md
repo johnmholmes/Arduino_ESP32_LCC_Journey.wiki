@@ -11,7 +11,7 @@ You will have to give every node you create a different ID number this is done i
 - // To set a new nodeid edit the next line
 - #define NODE_ADDRESS  2,1,13,0,0,0x77
 
-I have registered and I have my own unique node ID numbers from [OpenLCB](https://openlcb.org/knowledge-base/) this can be done free of charge and ensures we stay compliant with LCC standards. Every node have its own number so if use it on someone else's layout it will not have a conflict with their modules.
+I have registered and I have my own unique node ID numbers from [OpenLCB](https://openlcb.org/knowledge-base/) this can be done free of charge and ensures we stay compliant with LCC standards. Every node has its own number, so if use it on someone else's layout it will not have a conflict with their modules.
 
 in my case my value range is 5,1,1,1,0x8E,* which will give me potentially 255 node Ids.
 
