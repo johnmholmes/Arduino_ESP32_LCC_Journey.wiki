@@ -6,6 +6,6 @@ During testing I could not work out why I was not seeing sliders for the various
 
 See this [video](https://youtu.be/zKXhrFuAzt0)
 
-### %.9.5 release
+### 5.9.5 release
 
 I have now installed the latest test release 5.9.5 and this offers a more enhanced interface.
