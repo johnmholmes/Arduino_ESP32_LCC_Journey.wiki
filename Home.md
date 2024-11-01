@@ -10,15 +10,16 @@ Welcome to the Arduino LCC Journey wiki I first started to look into using OpenL
 
 ![version 0 0 2](https://github.com/user-attachments/assets/663d1331-acd0-4c37-88a0-16ffe5b75d00)
 
+- The next video [here](https://youtu.be/h11A7ldtA88) While it was disappointing at the time, David Harris took on board the issues, and was looking into the issues.
+
+----
 
 #### Version 0.1.0
 
 ![version 0 1 0](https://github.com/user-attachments/assets/1b15cabe-9769-46d8-9e02-193253773513)
 
-- The next video [here](https://youtu.be/h11A7ldtA88) While it was disappointing at the time, David Harris took on board the issues, and was looking into the issues. As of the 16/10/2024 we now have a sketch we have been testing and it is moving in the right direction.
-- The current example from the Arduino IDE will be updated once further testing has been completed. A snippet of the sketch in action can be seen [here](https://youtu.be/0XoKKGhBk2Y)
 
-### Goal For The First Project
+- The current example from the Arduino IDE will be updated once further testing has been completed. A snippet of the sketch in action can be seen [here](https://youtu.be/0XoKKGhBk2Y)
 
 In October 2024 I reached out to David again with a suggestion for an Arduino Nano sketch that would control 2 servos and give me access to 8 input or outputs. After a day or so David came back with a proposed sketch, which would do what I needed. REF [here ](https://github.com/openlcb/OpenLCB_Single_Thread) 
 
