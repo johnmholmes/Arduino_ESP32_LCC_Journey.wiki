@@ -8,7 +8,7 @@ Welcome to the Arduino LCC Journey wiki I first started to look into using OpenL
 
 - This was first documented by me in April 2024 in a short YouTube Video [here](https://youtu.be/L0j-5W70RMw). This gave the reason for looking at LCC as a possible LCB improvement for my Arduino based layout.
 
-- The sketch I had shown in this video has since been removed as it had issues connecting with the MERG CANUSB4. 
+- The sketch I had shown in this video is still available, but it had issues connecting with the MERG CANUSB4. 
 
 ![version 0 0 2](https://github.com/user-attachments/assets/663d1331-acd0-4c37-88a0-16ffe5b75d00)
 
