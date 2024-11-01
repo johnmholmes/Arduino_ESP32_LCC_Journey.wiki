@@ -20,9 +20,7 @@ In October 2024 I reached out to David again with a suggestion for an Arduino Na
 
 ![version 0 1 0](https://github.com/user-attachments/assets/1b15cabe-9769-46d8-9e02-193253773513)
 
-- The current example from the Arduino IDE will be updated once further testing has been completed. A snippet of the sketch in action can be seen [here](https://youtu.be/0XoKKGhBk2Y)
-
- REF [here ](https://github.com/openlcb/OpenLCB_Single_Thread) 
+- I have started to document the  using his sketch [here](https://youtu.be/0XoKKGhBk2Y) which is based on his repository [here. ](https://github.com/openlcb/OpenLCB_Single_Thread) 
 
 This repository is to allow me to work with David, to document it use and to allow us to debug the example before the next official release.
 
