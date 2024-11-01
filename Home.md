@@ -13,6 +13,8 @@ Welcome to the Arduino LCC Journey wiki I first started to look into using OpenL
 
 #### Version 0.1.0
 
+![version 0 1 0](https://github.com/user-attachments/assets/1b15cabe-9769-46d8-9e02-193253773513)
+
 - The next video [here](https://youtu.be/h11A7ldtA88) While it was disappointing at the time, David Harris took on board the issues, and was looking into the issues. As of the 16/10/2024 we now have a sketch we have been testing and it is moving in the right direction.
 - The current example from the Arduino IDE will be updated once further testing has been completed. A snippet of the sketch in action can be seen [here](https://youtu.be/0XoKKGhBk2Y)
 
