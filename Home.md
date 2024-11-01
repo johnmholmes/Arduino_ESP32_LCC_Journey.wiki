@@ -20,13 +20,21 @@ In October 2024 I reached out to David again with a suggestion for an Arduino Na
 
 ![version 0 1 0](https://github.com/user-attachments/assets/1b15cabe-9769-46d8-9e02-193253773513)
 
-- I have started to document the  using his sketch [here](https://youtu.be/0XoKKGhBk2Y) which is based on his repository [here. ](https://github.com/openlcb/OpenLCB_Single_Thread) 
+- I have started to show using this sketch on YouTube [here](https://youtu.be/0XoKKGhBk2Y) which is based on David's repository [here. ](https://github.com/openlcb/OpenLCB_Single_Thread) 
+
+----
+
+#### Next Steps
 
 This repository is to allow me to work with David, to document it use and to allow us to debug the example before the next official release.
 
 - Initial test showed a couple of minor bugs which would need to be ironed out. (Completed)
 - I needed to learn how to work with JMRI module configuration. (Progressing)
 - Another bug was found in the sketch which effected the inputs. (Fixed)
-- The plan is to make the sketch available for the MERG Arduino CAN shield, It has certain pins allocated for different use.
-- Possible changes to the user interface to use sliders for the servo.
-- Possibly getting the slider to change the servo on the fly.
+- The plan is to make the sketch available for the MERG Arduino CAN shield, It has certain pins allocated for different use. (Frequency Change required)
+- Possible changes to the user interface to use sliders for the servo.(Fixed in version 0.1.1)
+- Possibly getting the slider to change the servo on the fly. (fixed in version 0.1.1)
+
+#### Version 0.1.1
+
+We are waiting on the Arduino IDE to be updated to include this release 1/11/2024
