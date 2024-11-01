@@ -16,7 +16,9 @@ Welcome to the Arduino LCC Journey wiki I first started to look into using OpenL
 
 ----
 
-#### Version 0.1.0
+#### Version 0.1.0 
+
+Released October the 2nd 2024.
 
 In October 2024 I reached out to David again with a suggestion for an Arduino Nano sketch that would control 2 servos and give me access to 8 input or outputs. After a day or so David came back with a proposed sketch, which would do what I needed.
 
