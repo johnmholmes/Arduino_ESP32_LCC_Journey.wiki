@@ -14,4 +14,4 @@ While this is the start of another project for a LCC level crossing I will slowl
 
 ### LCC Level Crossing
 
-Since the first video for this project I then released another video to share how to download David's original repository as this fixed a few items that needed to be resolved. see this [video](https://youtu.be/fHstqE0uFKg)
+Since the first video for this project I then released another video to share how to download David's original repository as this fixed a few items that needed to be resolved. see this [video.](https://youtu.be/fHstqE0uFKg)
