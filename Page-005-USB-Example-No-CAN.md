@@ -12,7 +12,13 @@ To be able to use the sketch with NoCan you will need to follow this short [vide
 
 While this is the start of another project for a LCC level crossing I will slowly try to work through it. 
 
+### LCC Turnout control
+
+For this I will be using the 2ServoNIO_v1 sketch.
+
 ### LCC Level Crossing
+
+For this example I will be using the 2ServoNIO_Toggle sketch.
 
 Since the first video for this project I then released another video to share how to download David's original repository as this fixed a few items that needed to be resolved. see this [video.](https://youtu.be/fHstqE0uFKg)
 
