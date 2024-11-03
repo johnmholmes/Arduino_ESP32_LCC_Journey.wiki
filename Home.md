@@ -1,4 +1,8 @@
-Page Updated 1/11/24
+Page Updated 3/11/24
+
+### Can examples issue
+
+- We are currently working on a bug that has broken the Can side of the sketch examples in this repository, David is looking into it.
 
 ### Introduction
 
