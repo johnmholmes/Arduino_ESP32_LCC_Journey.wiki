@@ -21,7 +21,7 @@ Welcome to the Arduino LCC Journey wiki I first started to look into using OpenL
 
 ----
 
-#### Version 0.1.0 
+### Version 0.1.0 
 
 Released October the 2nd 2024.
 
@@ -30,6 +30,8 @@ In September 2024 I reached out to David again with a suggestion for an Arduino 
 ![version 0 1 0](https://github.com/user-attachments/assets/1b15cabe-9769-46d8-9e02-193253773513)
 
 - I have started to show using this sketch on YouTube [here](https://youtu.be/0XoKKGhBk2Y) which is based on David's repository [here. ](https://github.com/openlcb/OpenLCB_Single_Thread) 
+
+- The example sketches AVR2ServoNIO & AVR2ServoNIO_NoCan will only work correctly under version 0.1.0 and may need some attention for the next release 0.1.1
 
 ----
 
