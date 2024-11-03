@@ -46,7 +46,9 @@ This repository is to allow me to work with David, to document it use and to all
 - Possible changes to the user interface to use sliders for the servo.(Fixed in version 0.1.1)
 - Possibly getting the slider to change the servo on the fly. (fixed in version 0.1.1)
 
-#### Version 0.1.1
+----
+
+### Version 0.1.1
 
 We are waiting on the Arduino IDE to be updated to include this release 1/11/2024. You can see the extra examples now added.
 
