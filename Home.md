@@ -54,3 +54,8 @@ We are waiting on the Arduino IDE to be updated to include this release 1/11/202
 
 ![Screenshot 2024-11-01 140755](https://github.com/user-attachments/assets/3061d45f-5466-41e4-88ae-eea341ca254b)
 
+----
+
+### Future release
+
+David is currently working on a different Can library, which mean we can alter a number of configurations for different available Can Modules. I am currently testing and reporting back my findings so we are happy before it goes out as an official release.
