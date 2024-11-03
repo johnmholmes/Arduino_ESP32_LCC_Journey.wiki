@@ -1,4 +1,4 @@
-Page updated 31/10/24
+Page updated 3/11/24
 
 ### Introduction
 
@@ -14,11 +14,13 @@ While this is the start of another project for a LCC level crossing I will slowl
 
 ### LCC Turnout control
 
-For this I will be using the 2ServoNIO_v1 sketch.
+For this I will be using the 2ServoNIO_NoCan sketch.
 
 ### LCC Level Crossing
 
-For this example I will be using the 2ServoNIO_Toggle sketch.
+- This project will start with the original sketch AVR2ServoNIO_NoCan 
+
+- Once the next official release is available I may move over to the AVR2ServoNIO_toggle sketch once we are happy with testing of it.
 
 Since the first video for this project I then released another video to share how to download David's original repository as this fixed a few items that needed to be resolved. see this [video.](https://youtu.be/fHstqE0uFKg)
 
