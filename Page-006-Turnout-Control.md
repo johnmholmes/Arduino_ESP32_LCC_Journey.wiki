@@ -18,5 +18,9 @@ To use the mode as a stand alone module you do not need any of the CanBus items,
 
 I will just show this with the CanBus version as the configuration will be the same for each sketch version.
 
+- Sketch being used AVR2ServoNIO
+- Single turnout with servo on pin A4
+- Toggle switch on Pin 4
+- Route LEDs on pins 5 & 6
 
 
