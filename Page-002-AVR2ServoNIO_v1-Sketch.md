@@ -25,9 +25,13 @@ This diagram shows the current pins and the wire colours suggestion only.
 
 ### Outputs
 
-The Arduino Nano is capable of very small amount of current drain from its pins so care must be taken by the user not to go over its limits. Read the datasheet to avoid damaging your Arduino.
+The Arduino Nano is capable of suppling a very small amount of current drain from its pins so care must be taken by the user not to go over its limits. Read the datasheet to avoid damaging your Arduino.
 
 ----
+
+### Inputs
+
+The Nano inputs also have very limited voltage and current tolerances so care must be taken when working with them. Read the datasheet to avoid damaging your Arduino.
 
 #### LEDs (light Emitting Diodes)
 
