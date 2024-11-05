@@ -2,11 +2,11 @@ Page Updated 5/11/24
 
 ### Introduction
 
-While David's library offers lots of alternatives for hardware as in MCU choices and Can module choices. To help beginners I feel it is best to start of with a known platform to build up your experience with a new system. So with David's help I choose the Arduino Nano and the MCP2515 to explore and document the journey.
+While David's library offers lots of alternatives for hardware as in MCU choices and Can module choices. To help beginners I feel it is best to start of with a known platform to build up your experience with a new system. With David's help I choose the Arduino Nano and the MCP2515 to explore and document the journey.
 
 ### Hardware suggested By me
 
-I will be using the following items for this series.
+These items are readily available from various sources on the internet. I personally buy from Ali Express direct form China. The cost when I last purchased the equipment worked out about £6 for the MCU, shield, Can module, less the extra peripherals.
 
 - Arduino Nano clone ATmega328 the [datasheet](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
 - Arduino Nano sensor shield.
