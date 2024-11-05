@@ -16,6 +16,7 @@ I first started by looking at the example file OlcbBasicNode. and using the MERG
  - After hearing from Andrew Crosland of [Sprog LCC](https://www.sprog-dcc.co.uk/lcc) he confirmed it was a software issue.
 
 In September 2024 I reached out to David again and was advised he had been working on various examples for servo. I asked if he could write a sketch for an Arduino Nano with 2 servo's and 8 I/O channels. This was done within a few days and he had released the next version of the Library 0.1.0 with my current ask.
+
 ----
 
 ### Version 0.1.0 
