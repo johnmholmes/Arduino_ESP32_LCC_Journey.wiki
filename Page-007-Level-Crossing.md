@@ -10,3 +10,7 @@ This will be based on the library version 0.1.0 to start with as the next releas
 - You will also need the latest test release 5.9.5 of JMRI Found on this [page](https://www.jmri.org/download/index.shtml) in the left hand column. clicking on the link and on the next page scrolling down the page you will find the version for your operating system. Make sure you read all of the notes before doing so. 
 
 ----
+
+### Non Prototypical Crossing
+
+This is not meant to be a prototypical crossing but just to showcase what could be possible. The Arduino Nano may not be the best MCU to use in this case.
