@@ -4,7 +4,9 @@ Page Updated 5/11/24
 
 Welcome to my Arduino LCC Journey wiki, I first started to look into using OpenLCB in April 2024, after discovering the examples in the Arduino IDE library manager. The library was then at version 0.0.2. Here is a brief history showing the development of this library over the last few months.
 
-#### Version 0.0.2
+----
+
+### Version 0.0.2
 
 I first started by looking at the example file OlcbBasicNode. and using the MERG CANUSB4 to interface the module to JMRI running on my PC. This was first documented by me in April 2024 in a short YouTube Video [here](https://youtu.be/L0j-5W70RMw). This gave the reason for looking at LCC as a possible LCB improvement for my Arduino based layout.
 
@@ -31,7 +33,7 @@ Released October the 2nd 2024 in this screen grab you can see the example change
 
 ----
 
-#### Next Steps
+### Next Steps
 
 This repository is to allow me to work with David, to document it use and to allow us to debug the example before the next official release.
 
