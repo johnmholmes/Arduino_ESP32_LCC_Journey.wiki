@@ -1,6 +1,10 @@
-Page Updated 19/10/24
+Page Updated 5/11/24
 
-### Hardware used
+### Introduction
+
+While David's library offers lots of alternatives for hardware as in MCU choices and Can module choices. To help beginners I feel it is best to start of with a known platform to build up your experience with a new system. So with David's help I choose the Arduino Nano and the MCP2515 to explore and document the journey.
+
+### Hardware suggested By me
 
 I will be using the following items for this series.
 
