@@ -29,13 +29,15 @@ The Arduino Nano is capable of very small amount of current drain from its pins 
 
 ----
 
-#### Diodes
+#### LEDs (light Emitting Diodes)
 
 Depending on the type of diodes you use it is important to ensure the current draw is kept below 20 milliamps, this is done with a current limiting resistor of the correct value.
 
 ----
 
 #### Servos
+
+![Screenshot 2024-11-05 143310](https://github.com/user-attachments/assets/b9fe23b6-38d9-4bca-b0c3-2dffc8756b74)
 
 I use the SG90 servos from AliExpress, these so far have proven ok for me, however there are different types that are available. Just ensure you supply the Arduino shield through the 2.1 power jack. other wise you may see the Arduino Nano resetting it self due to voltage drops from the USB connector.
 
