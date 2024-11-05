@@ -16,7 +16,7 @@ These items are readily available from various sources on the internet. I person
 - 330 ohm resistors.
 - Various button, or toggle switches.
 - Dupont connectors.
-- [MERG](https://merg.org.uk/resources/cbus) CANUSB4 
+- [MERG](https://merg.org.uk/resources/cbus) CANUSB4 £12 less P+P at the time of writing this.
 
 ### Connecting Arduino & Can module
 
