@@ -1,1 +1,10 @@
-Page updated 2/11/24
+Page updated 5/11/24
+
+### Introduction
+
+This will be based on the library version 0.1.0 to start with as the next release 0.1.1 has not arrived in the Arduino IDE library manager as of 5/11/24
+
+- You can do this either with the AVR2ServoINO or AVR2ServoINO_NoCan sketches.
+- To use the NoCan version you will need to follow this 5 minute [video}(https://youtu.be/0vJ36M38TVw)
+- This will show some of the capabilities of this sketch.
+- You will also need the latest test release 5.9.5 of JMRI Found on this [page](https://www.jmri.org/download/index.shtml) in the left hand column. clicking on the link and on the next page scrolling down the page you will find the version for your operating system. Make sure you read all of the notes before doing so. 
