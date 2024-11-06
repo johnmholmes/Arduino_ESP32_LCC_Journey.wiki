@@ -14,3 +14,15 @@ This will be based on the library version 0.1.0 to start with as the next releas
 ### Non Prototypical Crossing
 
 This is not meant to be a prototypical crossing but just to showcase what could be possible. The Arduino Nano may not be the best MCU to use in this case.
+
+----
+
+### Hardware connections
+
+![Screenshot 2024-11-06 103536](https://github.com/user-attachments/assets/8c741484-e037-4fcb-90db-f47a523732bd)
+
+As per previous the following pins are used for the peripherals.
+- Pin 4 Left LED
+- Pin 5 Right LED
+- Pin 6 Push button or toggle switch
+- Pin A4 for the servo
