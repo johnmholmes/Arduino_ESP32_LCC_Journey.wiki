@@ -40,7 +40,7 @@ This repository is to allow me to work with David, to document it use and to all
 - Initial test showed a couple of minor bugs which would need to be ironed out. (Completed)
 - I needed to learn how to work with JMRI module configuration. (Progressing)
 - Another bug was found in the sketch which effected the inputs. (Fixed)
-- The plan is to make the sketch available for the MERG Arduino CAN shield, It has certain pins allocated for different use. (Frequency Change required)
+- The plan is to make the sketch available for the MERG Arduino CAN shield, It has certain pins allocated for different use. (Fixed with AVR2ServoNIOTCAN)
 - Possible changes to the user interface to use sliders for the servo.(Fixed in version 0.1.1)
 - Possibly getting the slider to change the servo on the fly. (fixed in version 0.1.1)(Bug reported and fig maybe sorted in JMRI 5.9.6 test release)
 
