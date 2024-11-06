@@ -42,18 +42,15 @@ This repository is to allow me to work with David, to document it use and to all
 - Another bug was found in the sketch which effected the inputs. (Fixed)
 - The plan is to make the sketch available for the MERG Arduino CAN shield, It has certain pins allocated for different use. (Frequency Change required)
 - Possible changes to the user interface to use sliders for the servo.(Fixed in version 0.1.1)
-- Possibly getting the slider to change the servo on the fly. (fixed in version 0.1.1)
+- Possibly getting the slider to change the servo on the fly. (fixed in version 0.1.1)(Bug reported and fig maybe sorted in JMRI 5.9.6 test release)
 
 ----
 
-### Version 0.1.1
+### Version 0.1.3
 
-We are waiting on the Arduino IDE to be updated to include this release 1/11/2024. You can see the extra examples now added.
+We are waiting on the Arduino IDE to be updated to include this release 6/11/2024. You can see the extra examples now added.
 
 ![Screenshot 2024-11-01 140755](https://github.com/user-attachments/assets/3061d45f-5466-41e4-88ae-eea341ca254b)
 
 ----
 
-### Future release
-
-David is currently working on a different Can library, which mean we can alter a number of configurations for different available Can Modules. I am currently testing and reporting back my findings so we are happy before it goes out as an official release.
