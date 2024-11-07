@@ -2,6 +2,10 @@
 
 ----
 
+## Arduino Nano LCC Journey
+
+----
+
 ### Introduction
 
 Welcome to my Arduino LCC Journey wiki, I first started to look into using OpenLCB in April 2024, after discovering the examples in the Arduino IDE library manager. The library was then at version 0.0.2. Here is a brief history showing the development of this library over the last few months.
