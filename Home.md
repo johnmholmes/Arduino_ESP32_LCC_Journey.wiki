@@ -52,7 +52,7 @@ This repository is to allow me to work with David, to document it use and to all
 
 ----
 
-### Version 0.1.4
+### Version 0.1.3 & 0.1.4
 
 Released 7/11/24 in the Arduino IDE you can see the extra examples now added.
 
