@@ -58,7 +58,7 @@ Released 7/11/24 in the Arduino IDE you can see the extra examples now added.
 
 ![Screenshot 2024-11-07 132614](https://github.com/user-attachments/assets/5e74eb61-9293-4947-9291-8966752cfe28)
 
-- This version still has a bug in the basic sketch version of AVR2ServoINO when using the Can interface version.
+- This version still has a bug in the basic sketch version of AVR2ServoINO when using the Can interface version. The fix for this is to swop the interrupt pin from pin 3 to pin 2.
 
 ----
 
