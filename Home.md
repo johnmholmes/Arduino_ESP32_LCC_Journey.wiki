@@ -62,6 +62,6 @@ Released 7/11/24 in the Arduino IDE you can see the extra examples now added.
 
 ----
 
-## Next version release
+### Next version release
 
 We are aiming at reducing the number of versions of this sketch to just one. This will offer a number of different options going forward. We are currently testing the sketch pre the final release.
