@@ -1,4 +1,4 @@
-## Page Updated 5/11/24
+## Page Updated 9/11/24
 
 ----
 
@@ -21,7 +21,8 @@ This is the link to the [datasheet](https://docs.arduino.cc/resources/datasheets
 
 This diagram shows the current pins and the wire colours suggestion only.
 
-![Screenshot 2024-10-19 153206](https://github.com/user-attachments/assets/057ddcf5-01f5-4f49-b207-33cceb1d0016)
+![Screenshot 2024-11-09 123654](https://github.com/user-attachments/assets/2f685c4a-3361-4920-af79-bd027f45a485)
+
 
 ----
 
