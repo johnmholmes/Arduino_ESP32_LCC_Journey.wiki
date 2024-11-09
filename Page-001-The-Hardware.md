@@ -7,6 +7,9 @@
 - Since starting this the main library has had a change which fixed the interrupt pin to Pin 2  from Pin 3.
 - The Final version 0.1.4 offers you the ability to change this within the sketch as well as the Can crystal frequency and the SPI Pin used.
 
+![Screenshot 2024-11-09 120722](https://github.com/user-attachments/assets/3a2b7939-4491-4470-8512-c7a1c3caa2a0)
+
+
 ### Introduction
 
 While David's library offers lots of alternatives for hardware as in MCU choices and Can module choices. To help beginners I feel it is best to start of with a known platform to build up your experience with a new system. With David's help I choose the Arduino Nano and the MCP2515 to explore and document the journey.
