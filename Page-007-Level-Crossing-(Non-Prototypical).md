@@ -4,7 +4,7 @@
 
 ### Introduction
 
-This will be based on the library version 0.1.0 to start with as the next release 0.1.1 has not arrived in the Arduino IDE library manager as of 5/11/24
+This will be based on the library version 0.1.0 to start with as the next release 0.1.4 has just arrived in the Arduino IDE library manager. 
 
 - You can do this either with the AVR2ServoINO or AVR2ServoINO_NoCan sketches.
 - To use the NoCan version you will need to follow this 5 minute [video}(https://youtu.be/0vJ36M38TVw)
