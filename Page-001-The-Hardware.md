@@ -7,8 +7,6 @@
 - Since starting this the main library has had a change which fixed the interrupt pin to Pin 2  from Pin 3.
 - The Final version 0.1.4 offers you the ability to change this within the sketch as well as the Can crystal frequency and the SPI Pin used.
 
-![Screenshot 2024-11-09 120722](https://github.com/user-attachments/assets/3a2b7939-4491-4470-8512-c7a1c3caa2a0)
-
 
 ### Introduction
 
@@ -52,7 +50,7 @@ The following are  pins used on the Arduino Nano.
 
 ![mcp2515](https://github.com/user-attachments/assets/ab8688b0-e6f4-4332-b23f-a52b0dbe9827)
 
-![mcp2515](https://github.com/user-attachments/assets/738f009c-dca1-49b4-85f1-fc7d685bde4b)
+![Screenshot 2024-11-09 120722](https://github.com/user-attachments/assets/3a2b7939-4491-4470-8512-c7a1c3caa2a0)
 
 ![canusb4_john](https://github.com/user-attachments/assets/8965b086-1c84-4e05-8b5a-6a34f8e0d89f)
 
