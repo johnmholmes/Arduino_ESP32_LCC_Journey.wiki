@@ -1,4 +1,4 @@
-## Page Updated 7/11/24
+## Page Updated 8/11/24
 
 ----
 
@@ -8,7 +8,7 @@
 
 ### Introduction
 
-Welcome to my Arduino LCC Journey wiki, I first started to look into using OpenLCB in April 2024, after discovering the examples in the Arduino IDE library manager. The library was then at version 0.0.2. Here is a brief history showing the development of this library over the last few months.
+Welcome to my Arduino LCC Journey, I first started to look into using OpenLCB/LCC in April 2024, after discovering the examples in the Arduino IDE library manager. The library was then at version 0.0.2. Here is a brief history showing the development of this library over the last few months.
 
 ----
 
@@ -18,10 +18,10 @@ I first started by looking at the example file OlcbBasicNode. and using the MERG
 
 ![version 0 0 2](https://github.com/user-attachments/assets/663d1331-acd0-4c37-88a0-16ffe5b75d00)
 
- - This highlighted an issue with the sketch which stopped it showing up within JMRI.
- - The next video [here](https://youtu.be/h11A7ldtA88) While it was disappointing at the time, David Harris took on board the issues, and was looking into the issues.
+ - This highlighted an issue with the sketch which stopped it showing up within JMRI. 
+ - The next video [here](https://youtu.be/h11A7ldtA88) While it was disappointing at the time, David Harris took on board the issues, and was looking into the issues. (This may have been due to the interrupt pin used by me at the time.)
  - At that stage we did not know if it was our CANUSB4 or the sketch.
- - After hearing from Andrew Crosland of [Sprog LCC](https://www.sprog-dcc.co.uk/lcc) he confirmed it was a software issue.
+ - After hearing from Andrew Crosland of [Sprog LCC](https://www.sprog-dcc.co.uk/lcc) he confirmed it was a software/hardware issue.
 
 In September 2024 I reached out to David again and was advised he had been working on various examples for servo. I asked if he could write a sketch for an Arduino Nano with 2 servo's and 8 I/O channels. This was done within a few days and he had released the next version of the Library 0.1.0 with my current ask.
 
