@@ -35,7 +35,7 @@ TJA1050 [Datasheet](https://grobotronics.com/images/companies/1/TJA1050.pdf?1574
 
 The following are  pins used on the Arduino Nano.
 
-- Pin 3 interrupts
+- Pin 2 interrupts
 - Pin 10 CS SS (Slave Select) (used to select the slave device, also known as CS or Chip Select)
 - Pin 11 SI MOSI (Master Out Slave In)
 - Pin 12 SO MISO (Master In Slave Out)
