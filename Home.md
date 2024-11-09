@@ -23,6 +23,8 @@ I first started by looking at the example file OlcbBasicNode. and using the MERG
  - At that stage we did not know if it was our CANUSB4 or the sketch.
  - After hearing from Andrew Crosland of [Sprog LCC](https://www.sprog-dcc.co.uk/lcc) he confirmed it was a software/hardware issue.
 
+![Screenshot 2024-11-09 105023](https://github.com/user-attachments/assets/a3e75d0c-a19c-4d07-af12-9be17606aa51)
+
 In September 2024 I reached out to David again and was advised he had been working on various examples for servo. I asked if he could write a sketch for an Arduino Nano with 2 servo's and 8 I/O channels. This was done within a few days and he had released the next version of the Library 0.1.0 with my current ask.
 
 ----
