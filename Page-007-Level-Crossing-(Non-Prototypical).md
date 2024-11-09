@@ -26,5 +26,6 @@ This is not meant to be a prototypical crossing but just to showcase what could 
 As per previous the following pins are used for the peripherals.
 - Pin 4 Left LED
 - Pin 5 Right LED
-- Pin 6 Push button or toggle switch
+- Pin 6 Push button or toggle switch (It could be from any input source.)
+- Pin 7 also connect to the Pin 6 Button or toggle switch (It could be from any input source.)
 - Pin A4 for the servo
