@@ -21,7 +21,8 @@ This is not meant to be a prototypical crossing but just to showcase what could 
 
 ### Hardware connections
 
-![Screenshot 2024-11-06 103536](https://github.com/user-attachments/assets/8c741484-e037-4fcb-90db-f47a523732bd)
+![Screenshot 2024-11-09 131317](https://github.com/user-attachments/assets/f68022c5-ee69-4c75-9206-167ce7b79a28)
+
 
 As per previous the following pins are used for the peripherals.
 - Pin 4 Left LED
@@ -29,3 +30,4 @@ As per previous the following pins are used for the peripherals.
 - Pin 6 Push button or toggle switch (It could be from any input source.)
 - Pin 7 also connect to the Pin 6 Button or toggle switch (It could be from any input source.)
 - Pin A4 for the servo
+- Pin A0 MP3 Player
