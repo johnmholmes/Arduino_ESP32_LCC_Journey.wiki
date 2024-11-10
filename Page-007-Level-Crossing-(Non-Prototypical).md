@@ -1,21 +1,16 @@
-## Page updated 9/11/24
+## Page updated 10/11/24
 
 ----
 
 ### Introduction
 
-This will be based on the library version 0.1.0 to start with as the next release 0.1.4 has just arrived in the Arduino IDE library manager. 
-
-- You can do this either with the AVR2ServoINO or AVR2ServoINO_NoCan sketches.
-- To use the NoCan version you will need to follow this 5 minute [video}(https://youtu.be/0vJ36M38TVw)
-- This will show some of the capabilities of this sketch.
-- You will also need the latest test release 5.9.5 of JMRI Found on this [page](https://www.jmri.org/download/index.shtml) in the left hand column. clicking on the link and on the next page scrolling down the page you will find the version for your operating system. Make sure you read all of the notes before doing so. 
+The initial videos used the AVR2ServoNIO sketch. However, I needed to add a few features to improve its functionality. With David's help and the release of version 0.1.4 of the library, we reworked the original sketch. This updated version is now based on the current AVR2ServoNIOTCAN sketch. Additionally, the version in my repository includes another tweak, which should be included in the next full library release. This upcoming release may consolidate the current three versions into a single unified version.
 
 ----
 
 ### Non Prototypical Crossing
 
-This is not meant to be a prototypical crossing but just to showcase what could be possible. The Arduino Nano may not be the best MCU to use in this case.
+This is not meant to be a prototypical level crossing, but just to showcase what is possible with this sketch, which was originally designed for throwing turnout and working 2 aspect LED signals on my layout. The Arduino Nano has proven this is well capable of doing this in my opinion.
 
 ----
 
@@ -31,3 +26,5 @@ As per previous the following pins are used for the peripherals.
 - Pin 7 also connect to the Pin 6 Button or toggle switch (It could be from any input source.)
 - Pin A4 for the servo
 - Pin A0 MP3 Player
+
+You could add a second servo and 2 extra LEDs if you wished to make it more realistic.
