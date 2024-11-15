@@ -12,7 +12,7 @@ Welcome to my Arduino LCC Journey, I first started to look into using OpenLCB/LC
 
 ----
 
-### Why the excitement
+#### Why the excitement
 
 After the first few days of using the example supplied I quickly realised just how powerful a sketch this was. It could be used with very little knowledge of C/C++ programming. It also offered an expandable platform that you could build on with the addition of the MCP2515 Can module. I am still exploring how far I can take this, which will continue into 2025.
 
