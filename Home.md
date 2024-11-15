@@ -64,6 +64,8 @@ Released 7/11/24 in the Arduino IDE you can see the extra examples now added.
 
 ----
 
-### Next version release
+### 0.1.5 released 15/11/2024
 
-We are aiming at reducing the number of versions of this sketch to just one. This will offer a number of different options going forward. We are currently testing the sketch pre the final release.
+![Screenshot 2024-11-15 204028](https://github.com/user-attachments/assets/c89a47b1-0423-46ea-911f-ef20aaa46c78)
+
+
