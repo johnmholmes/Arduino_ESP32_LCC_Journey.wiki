@@ -11,7 +11,7 @@ This sketch which is available from the OpenLCB_Single_Thread library manager. T
 
 ----
 
-### Arduino Nano Datasheet
+## Arduino Nano Datasheet
 
 This is the link to the [datasheet](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
 
