@@ -4,7 +4,7 @@
 
 ### Update note
 
-With the latest release of the library we now have only one version of the sketch, however this can be used with any of the versions here on my repository. all you need to do is uncomment the line as shown in the video.
+With the latest release of the main library, we now have only one version of the sketch, however this can be used with any of the versions here on my repository. all you need to do is uncomment the line as shown in the video.
 
 ### Introduction
 
