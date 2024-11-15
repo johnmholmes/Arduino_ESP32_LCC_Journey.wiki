@@ -17,6 +17,7 @@ Welcome to my Arduino LCC Journey, I first started to look into using OpenLCB/LC
 After the first few days of using the example supplied I quickly realised just how powerful a sketch this was. It could be used with very little knowledge of C/C++ programming. It also offered an expandable platform that you could build on with the addition of the MCP2515 Can module. I am still exploring how far I can take this, which will continue into 2025.
 
 While it was initially meant for just working two turnouts and some signals on my layout. With the sketch being developed with more features I became a wear this was capable of controlling various animations on my layout.
+
 ----
 
 ### Sketch History
