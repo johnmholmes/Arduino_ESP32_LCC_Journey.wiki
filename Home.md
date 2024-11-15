@@ -16,7 +16,12 @@ Welcome to my Arduino LCC Journey, I first started to look into using OpenLCB/LC
 
 After the first few days of using the example supplied I quickly realised just how powerful a sketch this was. It could be used with very little knowledge of C/C++ programming. It also offered an expandable platform that you could build on with the addition of the MCP2515 Can module. I am still exploring how far I can take this, which will continue into 2025.
 
-### Version 0.0.2
+While it was initially meant for just working two turnouts and some signals on my layout. With the sketch being developed with more features I became a wear this was capable of controlling various animations on my layout.
+----
+
+### Sketch History
+
+## Version 0.0.2
 
 I first started by looking at the example file OlcbBasicNode. and using the MERG CANUSB4 to interface the module to JMRI running on my PC. This was first documented by me in April 2024 in a short YouTube Video [here](https://youtu.be/L0j-5W70RMw). This gave the reason for looking at LCC as a possible LCB improvement for my Arduino based layout.
 
@@ -33,7 +38,7 @@ In September 2024 I reached out to David again and was advised he had been worki
 
 ----
 
-### Version 0.1.0 
+## Version 0.1.0 
 
 Released October the 2nd 2024 in this screen grab you can see the example changes made including the sketches you will be seeing in my videos and here on this WIKI.
 
@@ -45,7 +50,7 @@ Released October the 2nd 2024 in this screen grab you can see the example change
 
 ----
 
-### Version 0.1.3 & 0.1.4
+## Version 0.1.3 & 0.1.4
 
 Released 7/11/24 in the Arduino IDE you can see the extra examples now added.
 
@@ -55,7 +60,7 @@ Released 7/11/24 in the Arduino IDE you can see the extra examples now added.
 
 ----
 
-### 0.1.5 released 15/11/2024
+## 0.1.5 released 15/11/2024
 
 ![Screenshot 2024-11-15 204028](https://github.com/user-attachments/assets/c89a47b1-0423-46ea-911f-ef20aaa46c78)
 
