@@ -45,19 +45,6 @@ Released October the 2nd 2024 in this screen grab you can see the example change
 
 ----
 
-### Next Steps
-
-This repository is to allow me to work with David, to document it use and to allow us to debug the example before the next official release.
-
-- Initial test showed a couple of minor bugs which would need to be ironed out. (Completed)
-- I needed to learn how to work with JMRI module configuration. (Progressing)
-- Another bug was found in the sketch which effected the inputs. (Fixed)
-- The plan is to make the sketch available for the MERG Arduino CAN shield, It has certain pins allocated for different use. (Fixed with AVR2ServoNIOTCAN)
-- Possible changes to the user interface to use sliders for the servo.(Fixed in version 0.1.1)
-- Possibly getting the slider to change the servo on the fly. (fixed in version 0.1.3)(Bug reported and a fix maybe sorted in JMRI 5.9.6 test release)
-
-----
-
 ### Version 0.1.3 & 0.1.4
 
 Released 7/11/24 in the Arduino IDE you can see the extra examples now added.
