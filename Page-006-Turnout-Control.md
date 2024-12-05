@@ -53,9 +53,26 @@ Having picked your node from the list we now can start to customise its name. Th
 
 #### Speed Movement
 
-We have limited the ranger for the speed from 5 to 50 5 will move the servo very quickly and 50 is the slowest we feel is suitable not to interfere with other processes running on the node.
+We have limited the ranger for the speed from 5 to 50, 5 will move the servo very quickly and 50 is the slowest we feel is suitable not to interfere with other processes running on the node.
 
 ![speed](https://github.com/user-attachments/assets/38bad3fa-9898-4dd3-9dd9-3c18bfd4e220)
+
+#### Servo positions
+
+We have 3 possible positions we can choose, the first time you use it we will see all three are set to 90 degrees.
+
+![positions](https://github.com/user-attachments/assets/7de1fde0-863a-4f16-9341-5b7493e43a71)
+
+- The first thing I would suggest is starting with the closed position on servo 1 and slowly move the servo in one direction and then click on the more section and select trigger, this will move the servo slightly, then moving it back to 90the servo will move as you are making the changes.
+- Once set to 90 degrees fit the servo and mount to the baseboard, this should hold the turnout in its mid position.
+- Next slowly adjust the closed position until you reach the desired position to give good contact between the two rails.
+- Next change to the thrown position tab and the click on more and choose trigger, this will take the servo back to 90 degrees.
+- The repeat the step to set the desired throw required to achieve the good contact between the two rails.
+- These setting are automatically save to EEprom and will be recalled on stat up of the Arduino in future.
+
+This is the end of the servo setup next we need to setup an input to control the turnout movement.
+
+
 
 
 
