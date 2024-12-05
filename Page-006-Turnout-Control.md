@@ -34,6 +34,17 @@ I will just show this with the NoCan version as the configuration will be the sa
 - Route LEDs on pins 5 & 6
 - There are a vast number of ways of mounting the servo to the turnout so I will just show the servo on a bench.
 - Depending on the user decision on which type of turnouts they use, the want to also have a frog juicer which could also be controlled from this sketch with one of the delayed outputs.
+- Get started with the configuration of you node having followed the Basic setup from above.
+
+#### Choose the Node
+
+Opening the LCC Node configure from the LCC file tab then you will see your node connected as below.
+
+![choose the node](https://github.com/user-attachments/assets/660533ee-f529-49f4-a2ec-ce8cf39d5c40)
+
+#### Speed of movement
+
+
 
 
 
