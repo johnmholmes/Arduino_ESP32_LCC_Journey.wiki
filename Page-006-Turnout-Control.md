@@ -33,7 +33,7 @@ I will just show this with the NoCan version as the configuration will be the sa
 - Momentary push button / Toggle switch on Pin 4
 - Route LEDs on pins 5 & 6
 - There are a vast number of ways of mounting the servo to the turnout so I will just show the servo on a bench.
-- Depending on the user decision on which type of turnouts they use, the want to also have a frog juicer which could also be controlled from this sketch with one of the delayed outputs.
+- Depending on the user decision on which type of turnouts they use, they may also want to have a frog juicer, which could also be controlled from this sketch with one of the delayed outputs. Some frog juicer will be triggered by a short circuit being detected so follow the sellers directions for use.
 - Get started with the configuration of you node having followed the Basic setup from above.
 
 #### Choose the Node
@@ -42,7 +42,19 @@ Opening the LCC Node configure from the LCC file tab then you will see your node
 
 ![choose the node](https://github.com/user-attachments/assets/660533ee-f529-49f4-a2ec-ce8cf39d5c40)
 
-#### Speed of movement
+#### Name change
+
+Having picked your node from the list we now can start to customise its name. This for stand alone modules is not really important to do, however if you have a number of nodes attached to you layout and your PC it could help to pick the correct node in the future. You can have many connections to JMRI and it could be possible to use these standalone modules with JMRI for a small LCB using USB leads at a later date.
+
+- You can change either of these boxes to what ever help you to remember each node going forward.
+
+![node name](https://github.com/user-attachments/assets/9a5b64b8-c5d0-4a4f-8a9c-c5d282a898e1)
+
+#### Speed Movement
+
+We have limited the ranger for the speed from 5 to 50 5 will move the servo very quickly and 50 is the slowest we feel is suitable not to interfere with other processes running on the node.
+
+![speed](https://github.com/user-attachments/assets/38bad3fa-9898-4dd3-9dd9-3c18bfd4e220)
 
 
 
