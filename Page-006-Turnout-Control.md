@@ -47,6 +47,7 @@ Opening the LCC Node configure from the LCC file tab then you will see your node
 Having picked your node from the list we now can start to customise its name. This for stand alone modules is not really important to do, however if you have a number of nodes attached to you layout and your PC it could help to pick the correct node in the future. You can have many connections to JMRI and it could be possible to use these standalone modules with JMRI for a small LCB using USB leads at a later date.
 
 - You can change either of these boxes to what ever help you to remember each node going forward.
+- Remember to write any changes you make to save it to the EEprom!
 
 ![node name](https://github.com/user-attachments/assets/9a5b64b8-c5d0-4a4f-8a9c-c5d282a898e1)
 
