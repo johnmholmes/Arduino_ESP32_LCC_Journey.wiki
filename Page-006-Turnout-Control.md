@@ -6,11 +6,11 @@
 
 With the release of 0.1.5 in November my examples work with the main library installed onto your PC with the Arduino IDE.
 
-### Can Version Sketch
+### Can Node Sketch
 
 To create a node that will be used on a CanBus system use the following sketch AVR2Servo8IO. You will need to ensure JMRI is setup using version 5.9.6 and configure the connection in the drop down list to MERG Canusb.
 
-### Stand alone Node Sketch
+### Standalone Node Sketch
 
 To use the mode as a stand alone module you do not need any of the Can Bus items, and just program using JMRI and a USB lead. Ensure you have the grid connect adaptor setup with JMRI preferences.
 
@@ -24,7 +24,9 @@ I will just show this with the NoCan version as the configuration will be the sa
 
 - Sketch being used AVR2Servo8IONoCan
 - Single turnout with servo on pin A4
-- Momentary push button on Pin 4
+- Momentary push button / Toggle switch on Pin 4
 - Route LEDs on pins 5 & 6
+- There are a vast number of ways of mounting the servo to the turnout so I will just show the servo on a bench.
+- Depending on the user decision on which type of turnouts they use, the want to also have a frog juicer which could also be controlled from this sketch with one of the delayed outputs.
 
 
