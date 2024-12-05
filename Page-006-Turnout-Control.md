@@ -63,7 +63,8 @@ We have 3 possible positions we can choose, the first time you use it we will se
 
 ![positions](https://github.com/user-attachments/assets/7de1fde0-863a-4f16-9341-5b7493e43a71)
 
-- The first thing I would suggest is starting with the closed position on servo 1 and slowly move the servo in one direction and then click on the more section and select trigger, this will move the servo slightly, then moving it back to 90the servo will move as you are making the changes.
+- The first thing I would suggest is starting with the closed position on servo 1 and slowly move the servo in one direction and then click on the more section and select trigger, this will move the servo slightly, then moving it back to 90 the servo will move as you are making the changes.
+- for fine control once click on the slider you can use the keyboard arrow keys to make fine adjustments.
 - Once set to 90 degrees fit the servo and mount to the baseboard, this should hold the turnout in its mid position.
 - Next slowly adjust the closed position until you reach the desired position to give good contact between the two rails.
 - Next change to the thrown position tab and the click on more and choose trigger, this will take the servo back to 90 degrees.
