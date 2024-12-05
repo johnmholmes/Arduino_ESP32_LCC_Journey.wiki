@@ -70,6 +70,7 @@ We have 3 possible positions we can choose, the first time you use it we will se
 - Next change to the thrown position tab and the click on more and choose trigger, this will take the servo back to 90 degrees.
 - The repeat the step to set the desired throw required to achieve the good contact between the two rails.
 - These setting are automatically save to EEprom and will be recalled on stat up of the Arduino in future.
+- You can check the movements by changing the position tab and go to more and trigger the opposite position. 
 
 This is the end of the servo setup next we need to setup an input to control the turnout movement.
 
