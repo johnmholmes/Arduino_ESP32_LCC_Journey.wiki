@@ -53,26 +53,56 @@ Having picked your node from the list we now can start to customise its name. Th
 
 #### Speed Movement
 
-We have limited the ranger for the speed from 5 to 50, 5 will move the servo very quickly and 50 is the slowest we feel is suitable not to interfere with other processes running on the node.
+We have limited the ranger for the speed from 5 to 50, 5 will move the servo very quickly and 50 is the slowest we feel is suitable not to interfere with other processes running on the node. You can decide how quick you want once installed on the layout.
 
 ![speed](https://github.com/user-attachments/assets/38bad3fa-9898-4dd3-9dd9-3c18bfd4e220)
 
 #### Servo positions
 
-We have 3 possible positions we can choose, the first time you use it we will see all three are set to 90 degrees.
+You have 3 possible positions to choose from, the first time you use it they will be set to 90 degrees.
 
 ![positions](https://github.com/user-attachments/assets/7de1fde0-863a-4f16-9341-5b7493e43a71)
 
 - The first thing I would suggest is starting with the closed position on servo 1 and slowly move the servo in one direction and then click on the more section and select trigger, this will move the servo slightly, then moving it back to 90 the servo will move as you are making the changes.
-- for fine control once click on the slider you can use the keyboard arrow keys to make fine adjustments.
+- for fine control once you have clicked on the slider you can use the keyboard arrow keys to make fine adjustments.
 - Once set to 90 degrees fit the servo and mount to the baseboard, this should hold the turnout in its mid position.
-- Next slowly adjust the closed position until you reach the desired position to give good contact between the two rails.
+- Next slowly adjust the closed position until you reach the desired position to give good contact between the two rails. This may require the slider to be moved right or left, depending on the orientation of the servo on your board.
 - Next change to the thrown position tab and the click on more and choose trigger, this will take the servo back to 90 degrees.
-- The repeat the step to set the desired throw required to achieve the good contact between the two rails.
-- These setting are automatically save to EEprom and will be recalled on stat up of the Arduino in future.
-- You can check the movements by changing the position tab and go to more and trigger the opposite position. 
+- Then repeat the step to set the desired thrown position required to achieve the good contact between the two rails.
+- These setting are automatically saved to EEprom and will be recalled on start up of the Arduino in the future.
+- You can check both of the movements by changing the position tab and go to more and trigger the opposite position. 
 
 This is the end of the servo setup next we need to setup an input to control the turnout movement.
+
+### Control Movement of the servo
+
+You have a number of ways of controlling the servo movement to achieve closed or thrown position. Toggle on off switch, momentary push button. These are the simplest ways of setting them up, however you could use various other methods such as infra-red sensor to automatically switch the turnout. I will only show the two first mentioned ways.
+
+#### Toggle On Off switch
+
+This is the easiest way of ensuring the turnout is set on start up to match it last position.
+
+![input](https://github.com/user-attachments/assets/08659209-f4e9-4cbb-9252-87de01d38b23)
+
+- Here you can see I have the tab for I/O 1 highlighted.
+- I have given it a description of Pin 4.
+- I have set the channel type as Input with pull-up.
+- I have left the other 4 options set to 0 in this case.
+- You will will see the event values for the On and Off events to the right of these you will see copy and paste buttons.
+- select the copy button for the on event it will change to copied. Scroll up to the servo section, and we need to be in the closed position also labelled position 1. and you click on the paste button. you will then see the same as below.
+
+![teach 1](https://github.com/user-attachments/assets/67a250e7-bc5f-495e-b4f8-b67724e449c9)
+
+- You need to click on save changes at the bottom of the window.
+- Now you need to go to the Off event for pin 4 and click on the copy button it will change to copied.
+- Scroll up to the servo section and change to the thrown tab or position 3, and then click on the paste button.
+- Click on save changes and you are all configured if you change you toggle switch it will now operate the turnout as required.
+- You can close JMRI and run this a standalone module from now on.
+- If over time you find the turnout needs adjustment restart JMRI and click on the node in the config node window and adjust as required.
+
+
+
+#### Momentary push button
 
 
 
