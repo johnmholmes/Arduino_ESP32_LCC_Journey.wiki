@@ -1,4 +1,4 @@
-## Page updated 6/December/24
+## Page updated 6 December 24
 
 ----
 
