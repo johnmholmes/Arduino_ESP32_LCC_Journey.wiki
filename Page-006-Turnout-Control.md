@@ -1,10 +1,10 @@
-## Page updated 6 December 24
+## Page updated 7 December 24
 
 ----
 
-## Library Version 0.1.5
+## Library Version 0.1.6
 
-With the release of 0.1.5 in November my examples work with the main library installed onto your PC with the Arduino IDE.
+With the release of 0.1.6 in December my examples work with the main library installed onto your PC with the Arduino IDE.
 
 #### Basic setup
 
