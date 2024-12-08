@@ -1,4 +1,4 @@
-## Page updated 7 December 24
+## Page updated 8 December 24
 
 ----
 
@@ -14,7 +14,7 @@ With the release of 0.1.6 in December my examples work with the main library ins
 
 #### Can Node Sketch
 
-To create a node that will be used on a CanBus system use the following sketch AVR2Servo8IO. You will need to ensure JMRI is setup using version 5.9.6 and configure the connection in the drop down list to MERG Canusb.
+To create a node that will be used on a CanBus system use the following sketch AVR2Servo8IO_Can. You will need to ensure JMRI is setup using version 5.9.6 and configure the connection in the drop down list to MERG Canusb.
 
 #### Standalone Node Sketch
 
@@ -96,7 +96,7 @@ This is the easiest way of ensuring the turnout is set on start up to match it l
 - You need to click on save changes at the bottom of the window.
 - Now you need to go to the Off event for pin 4 and click on the copy button it will change to copied.
 - Scroll up to the servo section and change to the thrown tab or position 3, and then click on the paste button.
-- Click on save changes and you are all configured if you change you toggle switch it will now operate the turnout as required.
+- Click on save changes and you are all configured if you change your toggle switch it will now operate the turnout as required.
 - You can close JMRI and run this a standalone module from now on.
 - If over time you find the turnout needs adjustment restart JMRI and click on the node in the config node window and adjust as required.
 
@@ -104,9 +104,17 @@ This is the easiest way of ensuring the turnout is set on start up to match it l
 
 #### Momentary push button
 
+This only requires you to use a single push button connected to say pin 4 or I/O 1
 
+![toggle turnout](https://github.com/user-attachments/assets/22dd725c-30fc-494f-be48-495e84b740c8)
 
+- Changing the channel type to "Toggle with pull" you can use the same way of teaching as the above method.
 
+Now when you press the button it will move from position to the other, This works well if you are going to use the Can Bus system as multiple buttons around the layout can operate one Turnout.
+
+####  Add route LEDs
+
+You can easily add route LEDs if you wished using pins 5 & 6 as outputs, the LEDs will need a suitable current limiting resistor.
 
 
 
