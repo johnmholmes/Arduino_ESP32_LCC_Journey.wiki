@@ -26,6 +26,8 @@ To use the node as a standalone module you do not need any of the Can Bus items,
 
 ### Single Turnout Demonstration 
 
+![Screenshot 2024-12-08 103516](https://github.com/user-attachments/assets/ac39a4fd-6868-43d4-93db-12bf503a4780)
+
 I will just show this with the NoCan version as the configuration will be the same for each sketch version.
 
 - Sketch being used AVR2Servo8IONoCan
