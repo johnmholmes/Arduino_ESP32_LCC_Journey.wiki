@@ -1,4 +1,4 @@
-## Wiki Updated 12/Dec/24 turnout control page updated.
+## Wiki Updated 12 December 24 turnout control page updated.
 
 ----
 
