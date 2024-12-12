@@ -1,4 +1,8 @@
-## Wiki Updated 6/Dec/24 turnout control page updated.
+## Wiki Updated 12/Dec/24 turnout control page updated.
+
+----
+
+## Bug highlighted which effects the servo speed change. This is being worked on and a new set of codes will be released once fully tested.
 
 ----
 
