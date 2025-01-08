@@ -1,11 +1,11 @@
-## Page Updated 15/11/24
+## Page Updated 8 January 2025
 
 ----
 
 ## Important update
 
 - Since starting this the main library has had a change which fixed the interrupt pin to Pin 2  from Pin 3.
-- The Final version 0.1.4 offered you the ability to change this within the sketch as well as the Can crystal frequency and the SPI Pin used.
+- The latest version 0.1.8 offered more sketches as well as some changes to the ACAN library.
 
 
 ### Introduction
