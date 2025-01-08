@@ -12,7 +12,7 @@
 
 ### Introduction
 
-Welcome to my Arduino LCC Journey, I first started to look into using OpenLCB/LCC in April 2024, after discovering the examples in the Arduino IDE library manager. The library was then at version 0.0.2. Here is a brief history showing the development of this library over the last few months.
+Welcome to my Arduino / ESP32 LCC Journey, I first started to look into using OpenLCB/LCC in April 2024, after discovering the examples in the Arduino IDE library manager. The library was then at version 0.0.2. Here is a brief history showing the development of this library over the last few months.
 
 While I started of with the Arduino Nano at the end of 2024 I started testing the ESP32 versions as well and with the limited memory of the Arduino Nano I felt I really need to make these sketches convertible to the ESP32 as well. I will leave the Arduino sketches here as they maybe suitable for smaller layout use.
 
