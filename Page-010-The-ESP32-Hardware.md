@@ -14,4 +14,4 @@ This is the shield I will be using to allow me to connect various peripherals to
 
 The are various options for the GPIO pins as seen in this diagram. We need to setup 2 GPIO pins to connect our transceiver module.
 
-![Screenshot 2025-01-08 073918](https://github.com/user-attachments/assets/10bb9682-8add-40ed-b71e-fd787ab31436)
+![esp32 IO pinout](https://github.com/user-attachments/assets/4e6b1e44-06d2-4da4-b148-b0a46a5e9666)
