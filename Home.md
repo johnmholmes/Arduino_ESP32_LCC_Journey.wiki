@@ -1,6 +1,11 @@
 ## Wiki Updated 8 January 2025
 
 ----
+## Bug report email
+
+johnmholmes@tiscali.co.uk
+
+----
 
 ## Arduino Nano / ESP32 LCC Journey
 
