@@ -1,4 +1,4 @@
-## Wiki Updated 8 January 2025
+## Wiki Updated 21st January 2025
 
 ----
 ## Bug report email
@@ -11,7 +11,9 @@ johnmholmes@tiscali.co.uk
 
 ----
 
-### Bug highlighted which effects the servo speed change. This is being worked on and a new set of codes will be released once fully tested.
+### Bug highlighted which effects the servo speed change. 
+
+This has been reworked and a few other minor changes have been made this will be demonstrated in the next few days.
 
 ----
 
