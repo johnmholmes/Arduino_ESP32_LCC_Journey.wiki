@@ -1,4 +1,4 @@
-## Wiki Updated 21st January 2025
+## Wiki Updated 25th January 2025
 
 ----
 ## Bug report email
@@ -13,15 +13,19 @@ johnmholmes@tiscali.co.uk
 
 ### Bug highlighted which effects the servo speed change. 
 
-This has been reworked and a few other minor changes have been made this will be demonstrated in the next few days.
+We now have a working version which is still being tested. The speed change is working, but we are looking at some other possibilities which would enhance these sketches. If you wish to test them please report any issues you find so we can look into them.
 
 ----
 
 ### Introduction
 
-Welcome to my Arduino / ESP32 LCC Journey, I first started to look into using OpenLCB/LCC in April 2024, after discovering the examples in the Arduino IDE library manager. The library was then at version 0.0.2. Here is a brief history showing the development of this library over the last few months.
+Welcome to My Arduino Nano / ESP32 LCC Journey
 
-While I started of with the Arduino Nano at the end of 2024 I started testing the ESP32 versions as well and with the limited memory of the Arduino Nano I felt I really need to make these sketches convertible to the ESP32 as well. I will leave the Arduino sketches here as they maybe suitable for smaller layout use.
+After experimenting with CAN Bus and the CBUS protocol using an Arduino Nano paired with the MCP2515 CAN module, I discovered the OpenLCB Single Thread library available in the Arduino IDE library manager. At the time, the library was at version 0.0.2. Intrigued by its potential, I decided to give it a try.
+
+However, I quickly encountered issues with my setup. To address these challenges, I reached out to Dr. David Harris, the library’s current maintainer. Dr Harris kindly agreed to investigate the issue I was experiencing. A few months later, I followed up with him and learned that he had been working on a new release featuring a variety of sketches tailored for different devices.
+
+I specifically requested a simple Arduino Nano sketch that could control two servos while providing 8 input or output options. Within a few days, Dr. Harris shared a sketch for me to test. Although the sketch was still in its early development stages, I could already see its great potential.
 
 ----
 
