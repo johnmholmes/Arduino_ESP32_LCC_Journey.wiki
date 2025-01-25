@@ -1,13 +1,10 @@
-## Page Updated 15/11/24
+## Page Updated 25th Jan 2025
 
 ----
 
 ### Introduction
 
-This sketch which is available from the OpenLCB_Single_Thread library manager. This library has a number of examples, however I am just working with the AVR2ServoNIO Sketch.
-
-- One word of caution the version here has been edited to work with my setup.
-- The latest version 0.1.5 is now available.
+This sketch available from this repository requires to be setup as per the following.
 
 ----
 
