@@ -47,6 +47,12 @@ To make the process more accessible, all necessary steps and documentation will 
 
 ----
 
+#### Prerequisites
 
+Before using my examples, you’ll need to install the updated OpenLCB Single Thread library, as David has been actively enhancing it. This library contains many of the essential files required for LCC nodes to function properly. Additionally, ensure you have the latest release of JMRI, which is necessary for configuring the modules.
+
+To stay updated on our progress, I recommend checking out my LCC playlist on YouTube
+
+[YouTube LCC Playlist](https://studio.youtube.com/playlist/PL2Mz1GBib5At-XhSuIbOVxOFNjhXl8YUz)
 
 
