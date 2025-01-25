@@ -1,10 +1,10 @@
-## Page updated 8/11/24
+## Page updated 25 Jan 2025
 
 ----
 
 ### Introduction
 
-I would recommend that you copy my version and over write the example version from the IDE library example. By doing this you would only need to make two changes to the sketch, to make extra modules for yourself.
+If you download the repository you will be able to access the different files I have made available. I do not suggest porting these to other MCU unless you know what you are doing!
 
 ### Node ID
 
@@ -23,7 +23,7 @@ This section of code will need to be changed after initial uploading of the sket
 
 - /* To Force Reset EEPROM to Factory Defaults set this value t0 1, else 0.
    Need to do this at least once. (On first setup of any module set to 1 upload and 
-  then change to 0 JH)
+  then change to 0 )
 */
 - #define RESET_TO_FACTORY_DEFAULTS 1 // Set to 0 
 
