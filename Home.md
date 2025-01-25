@@ -37,6 +37,16 @@ While it was initially meant for just working two turnouts and some signals on m
 
 ----
 
+My Role in the Project
+
+In this project, I have taken on the role of testing various sketches and providing suggestions for their improvement. Along the way, I’ve also been learning how to create simple modules, some of which have been incorporated into the main library.
+
+Additionally, I manage the creation of YouTube videos to promote the work that David and I are doing. These videos aim to showcase the project’s progress and help others get started with it. I also develop alternative, pre-made sketches tailored to specific microcontroller units (MCUs). These ready-to-use sketches enable the public to download them and follow a few simple steps to set up their own modules.
+
+To make the process more accessible, all necessary steps and documentation will be included in the repository’s Wiki.
+
+----
+
 ### Sketch History
 
 #### Version 0.0.2
