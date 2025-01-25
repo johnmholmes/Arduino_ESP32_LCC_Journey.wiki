@@ -1,26 +1,18 @@
-## Page updated 12/Jan/25
+## Page updated 25 Jan 2025
 
 ----
 
-### 5.11.1 test release
+#### JMRI needs to at least 5.10
 
-I am currently testing this as it offers more LCC updates.
-
-### 5.10.0 release
-
-This is the latest stable release and will work for the examples shown.
-
-### 5.9.6 test release
-
-This has fixed the slider issue shown in the earlier videos.
-
-
-### 5.9.5 test release
-
-I have now installed the latest test release 5.9.5 and this offers a more enhanced interface.
-
-### 5.9.4 test release
-
-During testing I could not work out why I was not seeing sliders for the various setting tools within the CDI. This was due to me using JMRI version 5.8, David pointed out I really need version 5.9.4 to take full advantage of the CDI configuration tool.
+I am currently using the latest test release but you should be ok with version 5.10. I did show how to get the test release in this video
 
 See this [video](https://youtu.be/zKXhrFuAzt0)
+
+While this was pre version 5.10 it shows how you can get the latest test releases if you wish.
+
+I also test pre beta test release which can be found 
+
+https://builds.jmri.org/jenkins/job/testreleases/job/bobjacobsen/
+
+However this should only be used if you are having issues and have read the details and understand how to back up your settings!
+
