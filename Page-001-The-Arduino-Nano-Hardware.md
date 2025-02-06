@@ -1,4 +1,4 @@
-## Page Updated 25th January 2025
+## Page Updated 6th February 2025
 
 ----
 
@@ -51,6 +51,10 @@ The following are  pins used on the Arduino Nano.
 ![mcp2515](https://github.com/user-attachments/assets/ab8688b0-e6f4-4332-b23f-a52b0dbe9827)
 
 ![Screenshot 2024-11-09 120722](https://github.com/user-attachments/assets/3a2b7939-4491-4470-8512-c7a1c3caa2a0)
+
+### CANUSB4 Connection
+
+While the CANUSB4 can be supplied with 12 volts and ground via the connector. I use the USB to supply 5 volts from the PC and ground the unit to the PC as well. We then must set the jump correctly to do this. It is also very important to connect up the Can H & L correctly between units as well as connecting the unit to a ground pin on the Arduino or ESP 32!
 
 ![canusb4_john](https://github.com/user-attachments/assets/8965b086-1c84-4e05-8b5a-6a34f8e0d89f)
 
