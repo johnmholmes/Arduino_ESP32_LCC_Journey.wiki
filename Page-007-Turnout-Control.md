@@ -2,7 +2,7 @@
 
 ----
 
-## Library Version 0.1.6
+## Library Version 0.1.8
 
 With the release of 0.1.8 my examples work with the main library installed onto your PC with the Arduino IDE.
 
