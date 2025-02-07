@@ -14,4 +14,10 @@ This is the shield I will be using to allow me to connect various peripherals to
 
 The are various options for the GPIO pins as seen in this diagram. We need to setup 2 GPIO pins to connect our transceiver module.
 
+If we are using the SN65HVD230 3.3 volt transceiver the default pins are
+
+RX = pin 4
+
+TX = Pin 5 
+
 ![esp32 IO pinout](https://github.com/user-attachments/assets/4e6b1e44-06d2-4da4-b148-b0a46a5e9666)
