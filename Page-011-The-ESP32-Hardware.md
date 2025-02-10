@@ -20,12 +20,14 @@ We need to setup 2 GPIO pins to connect our transceiver module.
 
 If we are using the SN65HVD230 3.3 volt transceiver the default pins are
 
-- RX = pin 4
-- TX = Pin 5 
+- RX = pin 4 on the ESP32
+- TX = Pin 5 on the ESP32
 
 When using the ESPCan.h library which is part of David's OpenLCB_Single_thread library.
 
-![IMG_4188](https://github.com/user-attachments/assets/12c16df1-7f8e-4da0-9295-9325912bafc0)
+These will need to be the other way around on the transceiver module IE RX to TX and TX to RX.
+
+
 
 
 
