@@ -8,6 +8,10 @@ While the Arduino maybe able to cope with smaller layouts with less modules on t
 - This includes the M5Stack Mini Can and I understand there other Can transceiver is the same.
 - The cheap SN65hvd230 I have purchased from AliExpress are the same, However these are very easy to remove.
 
+![IMG_4217](https://github.com/user-attachments/assets/db894c78-3a1d-4285-b838-880dd0553345)
+
+
+
 #### Sensor Shield
 
 This is the shield I will be using to allow me to connect various peripherals to the ESP 32.
