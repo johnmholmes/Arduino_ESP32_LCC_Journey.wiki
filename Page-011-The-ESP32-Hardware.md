@@ -4,8 +4,8 @@
 
 While the Arduino maybe able to cope with smaller layouts with less modules on the Can Bus. I decided to investigate the ESP32 as this is a much better suited MCU. it has built in Can and only needs two pins to connect a transceiver chip to the Can Bus network. It runs faster and has more memory as well. It also can be used with the MCP2515 or MCP2518fd modules.
 
-- For people looking at using either the ESP32 or the Pi Pico using the built in Can controllers. Please be advised many of the Transceiver modules being sold come with a 120 ohm resistor installed across the Can H & L terminals, Which means your Can Bus will end up running below the advised 60 ohms.
-- This includes the M5Stack Mini Can and I understand there other Can transceiver is the same.
+- For people looking at using either the ESP32 or the Pi Pico using the built in Can controllers. Please be advised many of the transceiver modules being sold come with a 120 ohm resistor installed across the Can H & L terminals, Which means your Can Bus will end up running below the advised 60 ohms.
+- This includes the M5Stack Mini Can and I know there are other Can transceiver the same.
 - The cheap SN65hvd230 I have purchased from AliExpress are the same, However these are very easy to remove.
 
 ![IMG_4217](https://github.com/user-attachments/assets/db894c78-3a1d-4285-b838-880dd0553345)
