@@ -2,10 +2,6 @@
 
 ----
 
-## Library Version 0.1.9
-
-With the release of 0.1.9 my examples work with the main library installed onto your PC with the Arduino IDE.
-
 #### Basic setup
 
 - So once you have installed the Arduino Firmware onto your Arduino Nano, and you have mounted your servo to your chosen mount. It is very important to ensure the servo is at its Mid Point. Also make a note of the com port the Arduino Nano is connected too, as this will be needed for JMRI configuration.
