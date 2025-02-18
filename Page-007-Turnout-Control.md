@@ -1,10 +1,10 @@
-## Page updated 12/Jan/25
+## Page updated 18/Feb/25
 
 ----
 
-## Library Version 0.1.8
+## Library Version 0.1.9
 
-With the release of 0.1.8 my examples work with the main library installed onto your PC with the Arduino IDE.
+With the release of 0.1.9 my examples work with the main library installed onto your PC with the Arduino IDE.
 
 #### Basic setup
 
@@ -14,7 +14,7 @@ With the release of 0.1.8 my examples work with the main library installed onto 
 
 #### Can Node Sketch
 
-To create a node that will be used on a CanBus system use the following sketch AVR2Servo8IO_Can. You will need to ensure JMRI is setup using version 5.9.6 and configure the connection in the drop down list to MERG Canusb.
+To create a node that will be used on a Can Bus system use the following sketch AVR2Servo8IO_Can. You will need to ensure JMRI is setup using version 5.9.6 and configure the connection in the drop down list to MERG Canusb.
 
 #### Standalone Node Sketch
 
