@@ -1,12 +1,6 @@
-## Wiki Updated 15th Feb 2025
+## Wiki Updated 19th Feb 2025
 
 - For people looking at using either the ESP32 or the Pi Pico using the built in Can controllers. Please be advised many of the transceiver modules being sold come with a 120 ohm resistor installed across the Can H & L terminals, Which means your Can Bus will end up running below the advised 60 ohms.
-- This includes the M5Stack Mini Can and I know there are other Can transceiver the same.
-- The cheap SN65hvd230 I have purchased from AliExpress are the same, However these are very easy to remove.
-
-----
-
-## Arduino Nano / ESP32 LCC Journey
 
 ----
 
@@ -18,7 +12,7 @@ johnmholmes@tiscali.co.uk
 
 ### Bug highlighted which effects the servo speed change. 
 
-We now have a working version which is still being tested. The speed change is working, but we are looking at some other possibilities which would enhance these sketches. If you wish to test them please report any issues you find so we can look into them.
+We now have a working version which is still being tested. The speed change is working, but we are looking at some other possibilities which would enhance these sketches. The 1 and 2 Servo version have the latest version of the sketch. Once testing is complete I will update the others.
 
 ----
 
@@ -26,7 +20,7 @@ We now have a working version which is still being tested. The speed change is w
 
 Welcome to My Arduino Nano / ESP32 LCC Journey
 
-After experimenting with CAN Bus and the CBUS protocol using an Arduino Nano paired with the MCP2515 CAN module, I discovered the OpenLCB Single Thread library available in the Arduino IDE library manager. At the time, the library was at version 0.0.2. Intrigued by its potential, I decided to give it a try.
+After experimenting with CAN Bus and the CBUS protocol using an Arduino Nano paired with the MCP2515 CAN module, I discovered the OpenLCB_Single_Thread library available in the Arduino IDE library manager. At the time, the library was at version 0.0.2. Intrigued by its potential, I decided to give it a try.
 
 However, I quickly encountered issues with my setup. To address these challenges, I reached out to Dr. David Harris, the library’s current maintainer. Dr Harris kindly agreed to investigate the issue I was experiencing. A few months later, I followed up with him and learned that he had been working on a new release featuring a variety of sketches tailored for different devices.
 
@@ -54,10 +48,14 @@ To make the process more accessible, all necessary steps and documentation will 
 
 #### Prerequisites
 
-Before using my examples, you’ll need to install the updated OpenLCB Single Thread library, as David has been actively enhancing it. This library contains many of the essential files required for LCC nodes to function properly. Additionally, ensure you have the latest release of JMRI, which is necessary for configuring the modules.
+Before using my examples, you’ll need to install the updated OpenLCB_Single_Thread library, as David has been actively enhancing it. This library contains many of the essential files required for LCC nodes to function properly. Additionally, ensure you have the latest release of JMRI, which is necessary for configuring the modules.
 
 To stay updated on our progress, I recommend checking out my LCC playlist on YouTube
 
 [YouTube LCC Playlist](https://studio.youtube.com/playlist/PL2Mz1GBib5At-XhSuIbOVxOFNjhXl8YUz)
+
+#### Testing of sketches
+
+As part of the testing process, this was carried out using a small demo plank. While it is not a full-scale layout test bed, it serves well as a proof of concept. In February 2025, I began adding modules to my loft layout. The first few modules will feature single-turnout versions of the sketch with 12 inputs or outputs, along with a 13-input/output node that will be integrated into my block detection system. This will replace an Arduino Mega CMRI node that recently failed after five years of operation.
 
 
