@@ -15,3 +15,7 @@ The module we use has 3 terminals and has a trim pot for fine tuning. One issue 
 ![Screenshot 2025-02-20 114820](https://github.com/user-attachments/assets/01ca3ab2-ad21-42ad-b946-2e7b293b4afe)
 
 I have also found the 5mm version works well for my OO layout and fits between the sleeps, I also add some black shrink wrap to limit sideways light bleed effecting the second LED.
+
+#### Sketches
+
+While we have a number of sketches available that offer input control. It is important to note this type of sensor needs the input to be configure as just an input, and not use the input with pull options.
