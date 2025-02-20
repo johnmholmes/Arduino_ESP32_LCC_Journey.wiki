@@ -13,3 +13,5 @@ Active infrared (IR) sensors send out and detect infrared light. They have two m
 The module we use has 3 terminals and has a trim pot for fine tuning. One issue we come across for model railway use is they do not work well with black object, or things moving at very fast speed. Most modellers run their trains at scale speeds so this in not an issue. A small amount of silver tape or white paint works well for my use.
 
 ![Screenshot 2025-02-20 114820](https://github.com/user-attachments/assets/01ca3ab2-ad21-42ad-b946-2e7b293b4afe)
+
+I have also found the 5mm version works well for my OO layout and fits between the sleeps, I also add some black shrink wrap to limit sideways light bleed effecting the second LED.
