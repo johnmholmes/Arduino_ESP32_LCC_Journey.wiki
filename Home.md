@@ -12,7 +12,7 @@ johnmholmes@tiscali.co.uk
 
 ### Bug highlighted which effects the servo speed change. 
 
-We now have a working version which is still being tested. The speed change is working, but we are looking at some other possibilities which would enhance these sketches. The 1 and 2 Servo version have the latest version of the sketch. Once testing is complete I will update the others.
+- We now have a working version which is still being tested. The speed change is working, but we are looking at some other possibilities which would enhance these sketches. The 1 and 2 Servo version have the latest version of the sketch. Once testing is complete I will update the others.
 
 ----
 
