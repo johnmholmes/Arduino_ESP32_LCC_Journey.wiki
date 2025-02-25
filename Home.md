@@ -1,4 +1,4 @@
-## Wiki Updated 19th Feb 2025
+## Wiki Updated 25th Feb 2025
 
 - For people looking at using either the ESP32 or the Pi Pico using the built in Can controllers. Please be advised many of the transceiver modules being sold come with a 120 ohm resistor installed across the Can H & L terminals, Which means your Can Bus will end up running below the advised 60 ohms.
 
@@ -65,5 +65,7 @@ As part of the testing process, this was carried out using a small demo plank. W
 #### Wiki Pages
 
 Please be mindful that this is a work in progress, so page may get changed to make the guide flow better in the future.
+
+One challenge I’m facing is ensuring that input states are accurately reported within JMRI. Since LCC is designed to run independently once configured, we need to find a way to display this information correctly. We’re currently working on a 'start of day' setup to ensure my layout functions properly, as JMRI controls the train automation.
 
 
