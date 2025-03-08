@@ -1,4 +1,4 @@
-## Page updated 20 Feb 2025
+## Page updated 8/March/2025
 
 ----
 
@@ -18,4 +18,7 @@ I have also found the 5mm version works well for my OO layout and fits between t
 
 #### Sketches
 
-While we have a number of sketches available that offer input control. It is important to note this type of sensor needs the input to be configure as just an input, and not use the input with pull options.
+- I am currently setting up my layout with a number of 3Servo8IO nodes. You may wish to use one of the other sketches for your layout, however the 13 I/O sketch needs to be reworked to report correctly on JMRI start-up.
+- I could add more I/O, but feel this will work for me.
+- I set these pins for the IR Sensors as Inputs not Input-Pullup, as these module are not open collector type and the data pin supplies 0V to 5V to the Arduino data pins.
+- To get these to report correctly in JMRI only on start-up it is important to start JMRI before powering up the LCC network. This is not required if you are not using JMRI to control the layout.
