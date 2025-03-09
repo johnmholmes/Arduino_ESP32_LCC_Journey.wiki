@@ -24,12 +24,6 @@ johnmholmes@tiscali.co.uk
 
 ----
 
-### Bug highlighted which effects the servo speed change. 
-
-- We now have a working version which is still being tested. The speed change is working, but we are looking at some other possibilities which would enhance these sketches. The 1 and 2 Servo version have the latest version of the sketch. Once testing is complete I will update the others.
-
-----
-
 #### Introduction
 
 Welcome to My Arduino Nano / ESP32 LCC Journey
@@ -72,10 +66,11 @@ To stay updated on our progress, I recommend checking out my LCC playlist on You
 
 #### Testing of sketches
 
-As part of the testing process, this was carried out using a small demo plank. While it is not a full-scale layout test bed, it serves well as a proof of concept. In February 2025, I began adding modules to my loft layout. The first few modules will feature single-turnout versions of the sketch with 12 inputs or outputs, along with a 13-input/output node that will be integrated into my block detection system. This will replace an Arduino Mega CMRI node that recently failed after five years of operation. 
+As part of the testing process, this was carried out using a small demo plank. While it is not a full-scale layout test bed, it serves well as a proof of concept. In February 2025, I began adding modules to my loft layout. The first few modules will feature three-turnout versions of the sketch with 8 inputs or outputs, along with a 13-input/output node that will be integrated into my block detection system. This will replace an Arduino Mega CMRI node that recently failed after five years of operation. 
 
-One challenge I’m facing is ensuring that input states are accurately reported within JMRI. Since LCC is designed to run independently once configured, we need to find a way to display this information correctly. We’re currently working on a 'start of day' setup to ensure my layout functions properly, as JMRI controls the train automation.
+The challenge I was facing in ensuring that input states are accurately reported within JMRI. Since LCC is designed to run independently once configured, we now have a way to display this information correctly. 
 
+The 13 I/O sketch will need amending with the new input side of the code to ensure correct reporting.
 ---- 
 
 #### Wiki Pages
