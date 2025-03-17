@@ -1,4 +1,4 @@
-## Wiki Updated 25th Feb 2025
+## Wiki Updated 17th March 2025
 
 ### My Layout
 
@@ -66,7 +66,7 @@ To stay updated on our progress, I recommend checking out my LCC playlist on You
 
 #### Testing of sketches
 
-As part of the testing process, this was carried out using a small demo plank. While it is not a full-scale layout test bed, it serves well as a proof of concept. In February 2025, I began adding modules to my loft layout. The first few modules will feature three-turnout versions of the sketch with 8 inputs or outputs, along with a 13-input/output node that will be integrated into my block detection system. This will replace an Arduino Mega CMRI node that recently failed after five years of operation. 
+As part of the testing process, this was carried out using a small demo plank. While it is not a full-scale layout test bed, it serves well as a proof of concept. In February 2025, I began adding modules to my loft layout. The five modules will feature three-turnout versions of the sketch with 8 inputs or outputs, along with a 13-input/output node that will be integrated into my block detection system. This will replace an Arduino Mega CMRI node that recently failed after five years of operation. 
 
 The challenge I was facing in ensuring that input states are accurately reported within JMRI. Since LCC is designed to run independently once configured, we now have a way to display this information correctly. 
 
