@@ -70,7 +70,7 @@ As part of the testing process, this was carried out using a small demo plank. W
 
 The challenge I was facing in ensuring that input states are accurately reported within JMRI. Since LCC is designed to run independently once configured, we now have a way to display this information correctly. 
 
-The 13 I/O sketch will need amending with the new input side of the code to ensure correct reporting.
+The 13 I/O sketch has been updated and now reports correctly for JMRI use.
 ---- 
 
 #### Wiki Pages
