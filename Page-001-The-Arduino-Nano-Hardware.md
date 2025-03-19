@@ -1,4 +1,4 @@
-## Page Updated 6th February 2025
+## Page Updated 19th March 2025
 
 ----
 
@@ -9,6 +9,8 @@ While David's library offers lots of alternatives for hardware as in MCU choices
 ### Why Arduino Nano
 
 While the Arduino Nano has been around nearly a decade and may become obsolete as MicroChip changes the production runs of the particular Atmel chip. They will still be around for a long time, or the form factor should be in my opinion. These items are readily available from various sources on the internet. I personally buy from Ali Express direct form China. The cost when I last purchased the equipment worked out about £6 for the MCU, shield, Can module, less the extra peripherals.
+
+These unit are being pushed to there limits, and only allow for single teaching of events. They will be seen to be powerful when used along side JMRI on my layout.
 
 - Arduino Nano clone ATmega328 the [datasheet](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
 - Arduino Nano sensor shield.
