@@ -14,7 +14,7 @@ I was particularly drawn to the ability to use CAN Bus with the Arduino system, 
 
 ### ESP32 Note
 
-- For people looking at using either the ESP32 or the Pi Pico using the built in Can controllers. Please be advised many of the transceiver modules being sold come with a 120 ohm resistor installed across the Can H & L terminals, Which means your Can Bus will end up running below the advised 60 ohms.
+- For people looking at using either the ESP32 or the Pi Pico using the built in Can controllers. Please be advised many of the transceiver modules being sold come with a 120 ohm resistor installed across the Can H & L terminals, Which means your Can Bus will end up running below the advised 60 ohms. See this [video](https://youtu.be/gYTRRk5K3mg)
 
 ----
 
