@@ -4,7 +4,7 @@
 
 ### Introduction
 
-As I expand the LCC network on my layout, I need to focus on developing the main mimic panel. This will be a large control panel responsible for managing every section of the layout. It will use momentary push buttons to control various available routes. Due to the number of inputs required, I will be using the Arduino Mega 2560, which provides a significantly larger number of digital GPIO pins compared to smaller boards.
+As I expand the LCC network on my layout, I need to focus on developing the main mimic panel. This will be a large control panel responsible for managing every section of the layout. It will use momentary push buttons to control various available routes. Due to the number of inputs required, I will be using the Arduino Mega 2560, which provides 47 digital GPIO pins a significantly larger number compared to smaller boards.
 
 Pin Considerations:
 
@@ -16,6 +16,7 @@ Pin Considerations:
 - Pin 50 MISO (Master in Slave out)
 - Pin 2 Interrupt 
   - Pins 0 and 1 will not be used, as they are typically reserved for serial communication (RX/TX) when programming the Mega.
+  - Pins 3 - 49 make up the array for inputs or outputs 47 in total.  However careful consideration needs to taken not to expose the GPIO to over current draw or supply.
 
 Even the Arduino Mega will will have limitations for my layout, while I could  add i2c expander modules which could add extra 16 channels per device. My initial thoughts are it would be better to use two LCC nodes one controlling the inputs, and the second controlling the LED outputs.
 
@@ -37,4 +38,17 @@ Output consideration:
   - Each turnout would require 2 LEDs to show its current position.
 - Route indication
   - This would require the same number of LEDs as the block detection.
+
+----
+
+### Sketches:
+
+47 I/O Version:
+
+- I plan to test out various sketches, but the initial sketch will be a 47 channel I/O version which will allow for either input or outputs. Which will offer a wider user experience for others. This is just an expansion of the 13 I/O sketch. Its limitation is only being able to have one event being taught to a GPIO pin. However the way I plan to use this is not an issue.
+
+Screen shot:-
+
+![Screenshot 2025-03-23 063140](https://github.com/user-attachments/assets/0e13a31e-4f29-4b7f-8bb1-d5b401d413cb)
+
 
