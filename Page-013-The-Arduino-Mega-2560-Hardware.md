@@ -41,6 +41,14 @@ Output consideration:
 
 ----
 
+### Mega Hardware
+
+The Arduino Mega 2560 I will be using is this one which comes with the various breakout pins included. This should help keep the cost to around £10 depending on postage and packing to your locations. This includes the cost of the MCP2515 module
+
+![diymore](https://github.com/user-attachments/assets/0b64a627-85bd-4e31-a673-a54f8c2a7c2f)
+
+----
+
 ### Sketches:
 
 47 I/O Version:
