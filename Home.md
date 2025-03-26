@@ -1,4 +1,18 @@
-## Wiki Updated 17th March 2025
+## Wiki Updated 26th March 2025
+
+----
+
+### Introduction
+
+Welcome to My Arduino Nano/ Mega / ESP32 LCC Journey
+
+After experimenting with CAN Bus and the CBUS protocol using an Arduino Nano paired with the MCP2515 CAN module, I discovered the OpenLCB_Single_Thread library available in the Arduino IDE library manager. At the time, the library was at version 0.0.2. Intrigued by its potential, I decided to give it a try.
+
+However, I quickly encountered issues with my setup. To address these challenges, I reached out to Dr. David Harris, the library’s current maintainer. Dr Harris kindly agreed to investigate the issue I was experiencing. A few months later, I followed up with him and learned that he had been working on a new release featuring a variety of sketches tailored for different devices.
+
+I specifically requested a simple Arduino Nano sketch that could control two servos while providing 8 input or output options. Within a few days, Dr. Harris shared a sketch for me to test. Although the sketch was still in its early development stages, I could already see its great potential.
+
+----
 
 ### My Layout
 
@@ -12,27 +26,9 @@ I was particularly drawn to the ability to use CAN Bus with the Arduino system, 
 
 ----
 
-### ESP32 Note
-
-- For people looking at using either the ESP32 or the Pi Pico using the built in Can controllers. Please be advised many of the transceiver modules being sold come with a 120 ohm resistor installed across the Can H & L terminals, Which means your Can Bus will end up running below the advised 60 ohms. See this [video](https://youtu.be/gYTRRk5K3mg)
-
-----
-
 ### Bug report email
 
 johnmholmes@tiscali.co.uk
-
-----
-
-#### Introduction
-
-Welcome to My Arduino Nano / ESP32 LCC Journey
-
-After experimenting with CAN Bus and the CBUS protocol using an Arduino Nano paired with the MCP2515 CAN module, I discovered the OpenLCB_Single_Thread library available in the Arduino IDE library manager. At the time, the library was at version 0.0.2. Intrigued by its potential, I decided to give it a try.
-
-However, I quickly encountered issues with my setup. To address these challenges, I reached out to Dr. David Harris, the library’s current maintainer. Dr Harris kindly agreed to investigate the issue I was experiencing. A few months later, I followed up with him and learned that he had been working on a new release featuring a variety of sketches tailored for different devices.
-
-I specifically requested a simple Arduino Nano sketch that could control two servos while providing 8 input or output options. Within a few days, Dr. Harris shared a sketch for me to test. Although the sketch was still in its early development stages, I could already see its great potential.
 
 ----
 
@@ -66,11 +62,7 @@ To stay updated on our progress, I recommend checking out my LCC playlist on You
 
 #### Testing of sketches
 
-As part of the testing process, this was carried out using a small demo plank. While it is not a full-scale layout test bed, it serves well as a proof of concept. In February 2025, I began adding modules to my loft layout. The five modules will feature three-turnout versions of the sketch with 8 inputs or outputs, along with a 13-input/output node that will be integrated into my block detection system. This will replace an Arduino Mega CMRI node that recently failed after five years of operation. 
-
-The challenge I was facing in ensuring that input states are accurately reported within JMRI. Since LCC is designed to run independently once configured, we now have a way to display this information correctly. 
-
-The 13 I/O sketch has been updated and now reports correctly for JMRI use.
+The various sketches you can find here in the repository are made possible thanks to the collaboration of David Harris, while I learn more skills to be able to create my own design of software. 
 ---- 
 
 #### Wiki Pages
