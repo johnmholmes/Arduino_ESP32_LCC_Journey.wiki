@@ -14,6 +14,8 @@ Pin Considerations:
 - Pin 52 SCK (clock)
 - Pin 51 MOSI (master out slave in)
 - Pin 50 MISO (Master in Slave out)
+- 5 volt
+- GND
 - Pin 2 Interrupt 
   - Pins 0 and 1 will not be used, as they are typically reserved for serial communication (RX/TX) when programming the Mega.
   - Pins 3 - 49 make up the array for inputs or outputs 47 in total.  However careful consideration needs to taken not to expose the GPIO to over current draw or supply.
