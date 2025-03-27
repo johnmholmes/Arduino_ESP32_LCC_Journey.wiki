@@ -65,4 +65,4 @@ Screen shot:-
 
 This picture shows the Dupont wire connections I use. These should be hot glued or super glued  between the 7 pins Dupont on the MCP, and the MEGA ends I ten to only glue the 6 less the interrupt. Only once the unit has been tested to ensure reliable connection over time.
 
-
+![Screenshot 2025-03-27 120337](https://github.com/user-attachments/assets/d33c866a-1e0b-4572-afe0-6fef0ffa24fd)
