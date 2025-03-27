@@ -61,4 +61,8 @@ Screen shot:-
 
 ![Screenshot 2025-03-23 063140](https://github.com/user-attachments/assets/0e13a31e-4f29-4b7f-8bb1-d5b401d413cb)
 
+### MCP2515 Wiring
+
+This picture shows the Dupont wire connections I use. These should be hot glued or super glued  between the 7 pins Dupont on the MCP, and the MEGA ends I ten to only glue the 6 less the interrupt. Only once the unit has been tested to ensure reliable connection over time.
+
 
