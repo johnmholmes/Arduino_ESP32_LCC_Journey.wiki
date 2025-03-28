@@ -19,6 +19,7 @@ Pin Considerations:
 - Pin 2 Interrupt 
   - Pins 0 and 1 will not be used, as they are typically reserved for serial communication (RX/TX) when programming the Mega.
   - Pins 3 - 49 make up the array for inputs or outputs 47 in total.  However careful consideration needs to taken not to expose the GPIO to over current draw or supply.
+- Pins A0 to A5 would bring the pin count up to 53 channels
 
 Even the Arduino Mega will will have limitations for my layout, while I could  add i2c expander modules which could add extra 16 channels per device. My initial thoughts are it would be better to use two LCC nodes one controlling the inputs, and the second controlling the LED outputs.
 
