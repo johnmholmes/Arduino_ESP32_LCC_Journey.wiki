@@ -67,3 +67,11 @@ Screen shot:-
 This picture shows the Dupont wire connections I use. These should be hot glued or super glued  between the 7 pins Dupont on the MCP, and the MEGA ends I ten to only glue the 6 less the interrupt. Only once the unit has been tested to ensure reliable connection over time.
 
 ![Screenshot 2025-03-27 120337](https://github.com/user-attachments/assets/d33c866a-1e0b-4572-afe0-6fef0ffa24fd)
+
+### The latest adaptation of the sketch is for 48 I/O
+
+The new sketch has seen an improvement to the User interface within JMRI. It has 6 banks of Pins allocations which start at pin 3 and work up A0
+
+![Screenshot 2025-03-31 113421](https://github.com/user-attachments/assets/ad8076d5-878d-41d9-b445-dd52b02dbc91)
+
+
