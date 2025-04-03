@@ -1,4 +1,4 @@
-## Page Updated 19th March 2025
+## Page Updated 3rd April 2025
 
 ----
 
@@ -10,7 +10,7 @@ While David's library offers lots of alternatives for hardware as in MCU choices
 
 While the Arduino Nano has been around nearly a decade and may become obsolete as MicroChip changes the production runs of the particular Atmel chip. They will still be around for a long time, or the form factor should be in my opinion. These items are readily available from various sources on the internet. I personally buy from Ali Express direct form China. The cost when I last purchased the equipment worked out about £6 for the MCU, shield, Can module, less the extra peripherals.
 
-These unit are being pushed to their limits, and only allow for single teaching of events. They will be seen to be powerful when used along side JMRI on my layout.
+These unit are being pushed to their limits, while I thought they could used for single teaching of events. In January of 2025 David sent me another sketch which showed that we could use an Arduino Nano as a 13 output Node with the option for the 13 output to be taught a lot more depending on the end users requirement. We allowed for 40 Actions in total. This has now been added to the repository and is undergoing extensive testing now in April 2025. They will be seen to be powerful when used along side JMRI on my layout.
 
 - Arduino Nano clone ATmega328 the [datasheet](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
 - Arduino Nano sensor shield.
@@ -30,7 +30,7 @@ MCP2515 Microchip [Datasheet](https://grobotronics.com/images/companies/1/MCP251
 
 TJA1050 [Datasheet](https://grobotronics.com/images/companies/1/TJA1050.pdf?1574684188594)
 
-The following are  pins used on the Arduino Nano.
+The following are  pins used on the Arduino Nano in the 2 Servo 8 input / output sketch.
 
 - Pin 2 interrupts
 - Pin 10 CS SS (Slave Select) (used to select the slave device, also known as CS or Chip Select)
