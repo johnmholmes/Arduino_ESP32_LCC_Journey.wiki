@@ -20,7 +20,7 @@ These unit are being pushed to their limits, while I thought they could used for
 - 330 ohm resistors.
 - Various button, or toggle switches.
 - Dupont connectors.
-- [MERG](https://merg.org.uk/resources/cbus) CANUSB4 £12 less P+P at the time of writing this.
+- [MERG](https://merg.org.uk/resources/cbus) CANUSB4 £12 plus P+P at the time of writing this.
 
 ### Connecting Arduino & Can module
 
