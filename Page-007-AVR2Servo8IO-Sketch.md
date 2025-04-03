@@ -1,10 +1,12 @@
-## Page Updated 25th Jan 2025
+## Page Updated 3rd April 2025
 
 ----
 
 ### Introduction
 
-This sketch available from this repository requires to be setup as per the following.
+This sketch was the first one I showcased and has since inspired several alternatives within this repository. The goal is to keep it as user-friendly as possible. The use of SG90 servos makes it a great option for controlling various applications on the layout.
+
+While this sketch has some limitations compared to newer versions developed since the last update, it remains a solid choice. One potential drawback is that each channel can only be assigned a single on or off event, which may not suit those who prefer not to use JMRI for layout control after configuration. However, once you experience the power of JMRI, you may reconsider and adopt this approach yourself.
 
 ----
 
@@ -25,18 +27,22 @@ This diagram shows the current pins and the wire colours suggestion only.
 
 ### Outputs
 
-The Arduino Nano is capable of suppling a very small amount of current drain from its pins so care must be taken by the user not to go over its limits. Read the datasheet to avoid damaging your Arduino.
+The Arduino Nano can supply only a small amount of current from its pins, so users must take care not to exceed its limits. Refer to the datasheet to avoid damaging your Arduino.
 
 ----
 
 
 #### LEDs (light Emitting Diodes)
 
-Depending on the type of diodes you use it is important to ensure the current draw is kept below 20 milliamps, this is done with a current limiting resistor of the correct value.
+When driving LEDs, it may be best to use an inverted configuration—supplying 5V to the LED from the shield and using the GPIO pin to ground it when set to active low. However, a current-limiting resistor is still necessary to protect both the LED and the Arduino’s MCU from damage.
 
 #### Servos
 
-I use the SG90 servos from AliExpress, these so far have proven ok for me, however there are different types that are available. Just ensure you supply the Arduino shield through the 2.1 power jack. other wise you may see the Arduino Nano resetting it self due to voltage drops from the USB connector.
+I use SG90 servos from AliExpress, and so far, they have worked well for me. However, different types are available, so be sure to choose the right ones for your needs.
+
+To avoid issues, supply power to the Arduino shield through the 2.1mm power jack. Otherwise, you may experience the Arduino Nano resetting due to voltage drops from the USB connector. The shield includes an onboard voltage regulator, which should handle up to 1A, depending on the specific chip used by the manufacturer.
+
+The sketch moves only one servo at a time while iterating through the for loops in the code, so power consumption should not be an issue.
 
 ![Screenshot 2024-11-05 143310](https://github.com/user-attachments/assets/b9fe23b6-38d9-4bca-b0c3-2dffc8756b74)
 
@@ -62,7 +68,7 @@ You have the option to use the Arduino weak pull up resistors to hole the output
 
 #### Infrared Senor
 
-I often use these modules for spot detection on my layout already. 
+I use these modules for spot detection on my layout already. They have been tested already with a 3 servo version of this sketch already.
 
 ![Screenshot 2024-10-19 202100](https://github.com/user-attachments/assets/8b86e15c-88a4-443e-8b27-dc2175d10a4f)
 
