@@ -54,6 +54,10 @@ While the CANUSB4 can be supplied with 12 volts and ground via the connector. I 
 
 ![canusb4_john](https://github.com/user-attachments/assets/8965b086-1c84-4e05-8b5a-6a34f8e0d89f)
 
+### Nano Limitations!
+
+In my opinion The Nano is suitable for medium size layout which I class my home loft layout to be, at 24 foot x 23 foot with a 8 foot x 4 foot island section. As most of the heavy lifting will be done by a windows based PC running JMRI to control automation.
+
 
 
 
