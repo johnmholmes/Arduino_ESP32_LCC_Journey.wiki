@@ -1,4 +1,4 @@
-## Wiki Updated 26th March 2025
+## Wiki Updated 3rd April 2025
 
 ----
 
@@ -63,11 +63,16 @@ To stay updated on our progress, I recommend checking out my LCC playlist on You
 #### Testing of sketches
 
 The various sketches you can find here in the repository are made possible thanks to the collaboration of David Harris, while I learn more skills to be able to create my own design of software. 
+
 ---- 
 
 #### Wiki Pages
 
 Please be mindful that this is a work in progress, so page may get changed to make the guide flow better in the future.
+
+#### Choosing The Hardware
+
+While I started this expecting to just use the Arduino Nano, I feel as I have progressed along the journey I will need 3 different MCU's for my loft layout. Depending on your needs, you will need an understanding of each nodes strengths and weakness will be required. I will start to add this to the readme for each sketch over April and May 2025.
 
 
 
