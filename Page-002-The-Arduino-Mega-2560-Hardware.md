@@ -1,4 +1,4 @@
-## Page updated 3rd April 2025
+## Page updated 6th April 2025
 
 ----
 
@@ -62,6 +62,8 @@ Screen shot:-
 
 ![Screenshot 2025-03-23 063140](https://github.com/user-attachments/assets/0e13a31e-4f29-4b7f-8bb1-d5b401d413cb)
 
+----
+
 ### MCP2515 Wiring
 
 This picture shows the Dupont wire connections I use. These should be hot glued or super glued  between the 7 pins Dupont on the MCP, and the MEGA ends I ten to only glue the 6 less the interrupt. Only once the unit has been tested to ensure reliable connection over time.
@@ -73,5 +75,15 @@ This picture shows the Dupont wire connections I use. These should be hot glued 
 The new sketch has seen an improvement to the User interface within JMRI. It has 6 banks of Pins allocations which start at pin 3 and work up A0
 
 ![Screenshot 2025-03-31 113421](https://github.com/user-attachments/assets/ad8076d5-878d-41d9-b445-dd52b02dbc91)
+
+----
+
+### 48 Output Sketch
+
+The latest sketch under development builds on the 13 output example for the Arduino Nano. This allows for 140 actions to be taught to the various pins allocated to the Node. This has been split into 14 banks of 10 actions, which we feel makes it better than the 12 banks of 12 actions I had shown in a video during development.
+
+![Screenshot 2025-04-06 051625](https://github.com/user-attachments/assets/84c0e837-e3c9-464e-b0e0-be5ff8456f80)
+
+
 
 
