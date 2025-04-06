@@ -87,3 +87,22 @@ I use the MERG DTC2 kits for block detection on my layout these will work well w
 I have also been testing this kit from MERG for block detection.
 
 ![Screenshot 2024-10-19 202640](https://github.com/user-attachments/assets/d056eecb-2302-4802-965b-71611749ec47)
+
+
+----
+
+#### NCE BD20
+
+For those who do not want to solder but use premade items the NCEBD20 is available form https://tonystrains.com/product/nce-5240205-block-detector-bd20
+
+![Screenshot 2025-04-06 030629](https://github.com/user-attachments/assets/c8af43d7-c67f-4147-9bab-b21cf27af685)
+
+----
+
+#### cpOD Control Point Occupancy
+
+This is another device commercial available from Model Railroad control systems https://www.modelrailroadcontrolsystems.com/cpod-control-point-occupancy-detector
+
+![Screenshot 2025-04-06 030956](https://github.com/user-attachments/assets/11dafe1d-bd8a-4e64-a7f1-6b34aa2b55ed)
+
+----
