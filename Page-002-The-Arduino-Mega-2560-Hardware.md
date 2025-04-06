@@ -92,6 +92,7 @@ The sketch offers so many possibilities by changing the duration value and the r
 - Double Strobe puts the pin high, then low, then high, and then low. Parameter 1: how long the first low is held (100-25.5 sec). Parameter 2: how long the second low is held (100-25.5 sec)
 -Random alternates the pin between high and low. Parameter 1: a random period the pin in held high, between 20ms and 20min. Parameter 2: a random period the pin in held low, between 20ms and 20min. Note the random period is between the half and the whole of the chosen period.
 Eg: if the chosen period is 30 sec, then the random periods will be between 25 sec and 30 sec. This should work well for house lights for example.
+- Fire this uses two consecutive pins. It uses analogWtite to set the brightness of two LEDs attached to the pins. You may have to chose higher values to see an effect, as values below a threshold may not light the LED. Parameter 1: sets the randomness of the first pin of the pair. Parameter 2: sets the randomness of the second pin of the pair.
 
 
 
