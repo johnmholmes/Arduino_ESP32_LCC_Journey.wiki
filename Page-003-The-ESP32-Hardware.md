@@ -27,8 +27,9 @@ The are various options for the GPIO pins as seen in this diagram.
 
 #### 2 servo 8 I/O Example
 
-So we have been adapting the AVR version of the sketch to work on the ESP32, while this is still undergoing testing it is here to show you its possibilities. Depending on the DEV board you chose will depend on the pin configuration. I have decided to go with the following two pins for connecting the transceiver module. To try and keep commonality with M5STACK Atom we will use pins 32 for RX and pin 26 for TX.
+So we have been adapting the AVR version of the sketch to work on the ESP32, while this is still undergoing testing it is here to show you its possibilities. Depending on the DEV board you chose will depend on the pin configuration. I have decided to go with the following two pins for connecting the transceiver module. To try and keep commonality with M5STACK Atom we will use pins 32 for RX and pin 26 for TX. You can also see the pins I have gone with for initial testing of the module.
 
+![Screenshot 2025-04-08 085209](https://github.com/user-attachments/assets/cda47286-569f-45cd-abd9-12cbd273aaed)
 
 
 
