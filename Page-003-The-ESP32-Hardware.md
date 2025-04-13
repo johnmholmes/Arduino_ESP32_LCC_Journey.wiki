@@ -1,4 +1,4 @@
-## Page Updated 8 April 2025
+## Page Updated 13 April 2025
 
 ### Introduction
 
@@ -25,11 +25,10 @@ The are various options for the GPIO pins as seen in this diagram.
 ![esp32 IO pinout](https://github.com/user-attachments/assets/4e6b1e44-06d2-4da4-b148-b0a46a5e9666)
 
 
-#### 2 servo 8 I/O Example
+#### 2 servo 15 I/O Example
 
 So we have been adapting the AVR version of the sketch to work on the ESP32, while this is still undergoing testing it is here to show you its possibilities. Depending on the DEV board you chose will depend on the pin configuration. I have decided to go with the following two pins for connecting the transceiver module. To try and keep commonality with M5STACK Atom we will use pins 32 for RX and pin 26 for TX. You can also see the pins I have gone with for initial testing of the module.
 
-![Screenshot 2025-04-08 085209](https://github.com/user-attachments/assets/cda47286-569f-45cd-abd9-12cbd273aaed)
-
+![Screenshot 2025-04-13 130050](https://github.com/user-attachments/assets/9441669b-89da-4d75-bd70-1d1f14db94d5)
 
 
