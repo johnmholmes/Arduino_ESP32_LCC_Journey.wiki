@@ -18,12 +18,6 @@ This is the shield I will be using to allow me to connect various peripherals to
 
 ![IMG_4149](https://github.com/user-attachments/assets/63c63ebf-c79f-4bef-af35-1f971d131167)
 
-#### Pinout
-
-The are various options for the GPIO pins as seen in this diagram. 
-
-![esp32 IO pinout](https://github.com/user-attachments/assets/4e6b1e44-06d2-4da4-b148-b0a46a5e9666)
-
 
 #### 2 servo 15 I/O Example
 
