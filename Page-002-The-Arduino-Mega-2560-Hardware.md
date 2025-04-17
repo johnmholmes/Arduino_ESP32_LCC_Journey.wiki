@@ -46,11 +46,12 @@ Output consideration:
 
 ### Mega Hardware
 
-The Arduino Mega 2560 I will be using is this one which comes with the various breakout pins included. This should help keep the cost to around £10 depending on postage and packing to your locations. This includes the cost of the MCP2515 module
+The Arduino Mega 2560 I was using is this one. Which comes with the various breakout pins included. This should help keep the cost to around £15 depending on postage and packing to your locations. This includes the cost of the MCP2515 module
 
 ![Screenshot 2025-03-27 114033](https://github.com/user-attachments/assets/94516da4-3ced-4fbf-b5ef-5d80993b5b8b)
 
-- Possible issue has been found with this Mega during testing for using an IO i2c expander has shown we can not use the normal pins used for i2c which would be  pin 20 SDA and pin 21 SCL. This has been reported to the device manufactures for their feedback.
+- An issue has been found with this Mega during testing for using an IO i2c expander has shown we can not use the normal pins used for i2c which would be  pin 20 SDA and pin 21 SCL. This has been reported to the device manufactures for their feedback.
+- We have found the issue to be pin 21 which is outputting 5 volts. This means I will work with a standard Arduino Mega instead with the standard sensor shield on top.
 
 ----
 
