@@ -28,5 +28,6 @@ So we have been adapting the AVR version of the sketch to work on the ESP32, whi
 
 This sketch is being tested and may have bugs
 
+![Screenshot 2025-05-24 183545](https://github.com/user-attachments/assets/0639ca28-9610-4a79-bcb7-89de40ec9ffe)
 
 
