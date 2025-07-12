@@ -28,7 +28,7 @@ I was particularly drawn to the ability to use CAN Bus with the Arduino system, 
 
 ### Bug report email
 
-johnmholmes@tiscali.co.uk
+johnmarkholmes.jh@gmail.com
 
 ----
 
