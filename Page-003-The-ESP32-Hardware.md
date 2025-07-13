@@ -29,10 +29,21 @@ July 2025 has seen some progress on developing the ESP32 using the Can Transceiv
 - We have had to change the pins we had originally used for the Can transceiver, as we need to gain access to the i2c pins.
 - This sketch is being tested and may have bugs
 - The sketch also allow for you to alter the time between the EEPROM rewrites for the current servo positions.
+- Servos use pins 25 and 33.
+- Input/outputs use pins 14,27,26,32,15,4,16,23
 
 ![Screenshot 2025-05-24 183545](https://github.com/user-attachments/assets/0639ca28-9610-4a79-bcb7-89de40ec9ffe)
 
 - This does mean I may offer extra servos versions of the sketch in the near future.
+
+####JMRI Screen Grabs
+
+Here you can see the change that allows you to set the time for the servo current position EEPROM saves. The value of 190 give approximately 30 minutes. Which is only recorded if the servo is now in a different position since the last time value check. 
+- This value should give you over 5 years of continues use of the Node.
+
+![servo save ](https://github.com/user-attachments/assets/6020a291-3f3e-4155-8c7b-43a2d0165961)
+
+- The rest of the setting are as per the Arduino version of the sketch.
 
 #### 2 servo 24 I/O Example
 
