@@ -51,6 +51,17 @@ This sketch allows for the user to expand the number of inputs or output in a lo
 
 ![IMG_4522](https://github.com/user-attachments/assets/89fba462-800b-484f-b0f8-a1e952574e2b)
 
+The first difference to the previous sketch is the native pins have been named as can be seen here.
+
+![native pins](https://github.com/user-attachments/assets/337fd326-34c5-4832-bde9-011d67a253cc)
+
+Next you can see we have the MCP23017 two port banks.
+
+![mcp port pins](https://github.com/user-attachments/assets/b42dcb75-9ae1-452a-a0df-3110186208af)
+
+- These offer the same choices as the native pins
+
+
 
 
 
