@@ -1,4 +1,4 @@
-## Page Updated 24 May 2025
+## Page Updated 13 July 2025
 
 ### Introduction
 
@@ -22,9 +22,11 @@ This is the shield I will be using to allow me to connect various peripherals to
 
 ![lawl](https://github.com/user-attachments/assets/6d9b35da-5fbd-47f2-81f6-87b25ccc4f4d)
 
-#### 2 servo 15 I/O Example
+#### 2 servo 8 I/O Example
 
-So we have been adapting the AVR version of the sketch to work on the ESP32, while this is still undergoing testing it is here to show you its possibilities. Depending on the DEV board you chose will depend on the pin configuration. I have decided to go with the following two pins for connecting the transceiver module. 
+July 2025 has seen some progress on developing the ESP32 using the Can Transceiver module. The first test sketch has been added to the repository for Can Bus. It did high light we are limited to the number of pins we can use for Inputs/Outputs. This limitation has meant we will be adding a MCP23017 module sketch, which is currently being tested.
+
+We have had to change the pins we had originally used for the Can transceiver, as we need to gain access to the i2c pins.
 
 This sketch is being tested and may have bugs
 
