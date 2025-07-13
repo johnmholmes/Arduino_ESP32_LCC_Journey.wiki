@@ -24,14 +24,23 @@ This is the shield I will be using to allow me to connect various peripherals to
 
 #### 2 servo 8 I/O Example
 
-July 2025 has seen some progress on developing the ESP32 using the Can Transceiver module. The first test sketch has been added to the repository for Can Bus. It did high light we are limited to the number of pins we can use for Inputs/Outputs. This limitation has meant we will be adding a MCP23017 module sketch, which is currently being tested.
+July 2025 has seen some progress on developing the ESP32 using the Can Transceiver module. The first test sketch has been added to the repository for Can Bus. It did high light we are limited to the number of pins we can use for Inputs/Outputs. 
 
 - We have had to change the pins we had originally used for the Can transceiver, as we need to gain access to the i2c pins.
 - This sketch is being tested and may have bugs
+- The sketch also allow for you to alter the time between the EEPROM rewrites for the current servo positions.
 
 ![Screenshot 2025-05-24 183545](https://github.com/user-attachments/assets/0639ca28-9610-4a79-bcb7-89de40ec9ffe)
 
 - This does mean I may offer extra servos versions of the sketch in the near future.
+
+#### 2 servo 24 I/O Example
+
+This sketch allows for the user to expand the number of inputs or output in a local area of the layout.
+
+![IMG_4522](https://github.com/user-attachments/assets/89fba462-800b-484f-b0f8-a1e952574e2b)
+
+
 
 
 
