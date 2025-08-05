@@ -1,8 +1,8 @@
-## Page Updated 13 July 2025
+## Page Updated 5 August 2025
 
 ### Introduction
 
-While the Arduino Nano maybe able to cope with smaller layouts with less modules on the Can Bus. I decided to investigate the ESP32 as this is a much better suited MCU. it has built in Can and only needs two pins to connect a transceiver chip to the Can Bus network. It runs faster and has more memory as well. It also can be used with the MCP2515 or MCP2518fd modules.
+While the Arduino Nano maybe able to cope with smaller layouts with less modules on the Can Bus. I decided to investigate the ESP32 as this is a much better suited MCU. it has built in Can and only needs two pins to connect a transceiver chip to the Can Bus network, I am using the SN65hvd230. The ESP32  runs faster and has more memory. It also can be used with the MCP2515 or MCP2518fd modules over SPI but needs more pins to be allocated.
 
 - For people looking at using either the ESP32 or the Pi Pico using the built in Can controllers. Please be advised many of the transceiver modules being sold come with a 120 ohm resistor installed across the Can H & L terminals, Which means your Can Bus will end up running below the advised 60 ohms.
 - This includes the M5Stack Mini Can and I know there are other Can transceiver the same.
@@ -24,7 +24,7 @@ This is the shield I will be using to allow me to connect various peripherals to
 
 #### 2 servo 8 I/O Example
 
-July 2025 has seen some progress on developing the ESP32 using the Can Transceiver module. The first test sketch has been added to the repository for Can Bus. It did high light we are limited to the number of pins we can use for Inputs/Outputs. 
+July 2025 had seen some progress on developing the ESP32 using the Can Transceiver module. The first test sketch has been added to the repository for Can Bus. It did high light we are limited to the number of pins we can use for Inputs/Outputs. 
 
 - We have had to change the pins we had originally used for the Can transceiver, as we need to gain access to the i2c pins.
 - This sketch is being tested and may have bugs
@@ -60,6 +60,10 @@ Next you can see we have the MCP23017 two port banks.
 ![mcp port pins](https://github.com/user-attachments/assets/b42dcb75-9ae1-452a-a0df-3110186208af)
 
 - These offer the same choices as the native pins
+
+#### So what is next
+
+The next version of the ESP32 journey is to work with the PCA9685 as well as the MCP23017. This will allow for more servos to added or use the PCA9685 for LED effects.
 
 
 
