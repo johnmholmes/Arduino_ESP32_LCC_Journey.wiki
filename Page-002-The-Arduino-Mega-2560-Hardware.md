@@ -45,6 +45,7 @@ Output consideration:
 
 - 48 I/O example
 - 63 output example
+- 63 input example
 
 Each of these examples offer me a wide range of user cases. At this stage I am testing them with a USB lead using Grid Connect Adapter. I can make the MCP2515 example available now. However I am looking at using the MCP2518FD module to improve buffering.
 
