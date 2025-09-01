@@ -1,10 +1,10 @@
-## Page updated 1st September 2025 2025
+## Page updated 1st September 2025
 
 ----
 
 ### Introduction
 
-As I expand the LCC network on my layout, I need to focus on developing the main mimic panel. This will be a large control panel responsible for managing every section of the layout. It will use momentary push buttons to control various available routes. Due to the number of inputs required, I will be using the Arduino Mega 2560, which provides 48 digital GPIO pins a significantly larger number compared to smaller boards.
+As I expand the LCC network on my layout, I need to focus on developing the main mimic panel. This will be a large control panel responsible for managing every section of the layout. It will use momentary push buttons to control various available routes. Due to the number of inputs required, I will be using the Arduino Mega 2560, which provides 63 digital GPIO pins a significantly larger number compared to smaller boards.
 
 Pin Considerations:
 
@@ -41,7 +41,12 @@ Output consideration:
 
 ----
 
+### Sketch Examples
 
+- 48 I/O example
+- 63 output example
+
+Each of these examples offer me a wide range of user cases. At this stage I am testing them with a USB lead using Grid Connect Adapter. I can make the MCP2515 example available now. However I am looking at using the MCP2518FD module to improve buffering.
 
 
 
