@@ -1,5 +1,13 @@
 ## Wiki Updated 3rd April 2025
 
+- The Arduino Nano Sketches have been reworked with some sketches dropped.
+- You now only need to use the Config.h to alter the two or 3 lines of code
+- Node ID
+- Factory EEPROM reset.
+- Servo sketches EEPROM rewrite if they have moved in the last 60 minutes. You can reduce the time between storing the current position changes.
+
+This will be the last planned changes to the Nano sketches. A new folder will be created for the Arduino Nano R4 as this will be used for the Generation 2 sketches in the future.
+
 ----
 
 ### Introduction
