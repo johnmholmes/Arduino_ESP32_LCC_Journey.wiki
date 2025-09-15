@@ -15,7 +15,7 @@ While the Arduino Nano R3 has been around nearly a decade and recently had a new
 
 These Nano R3 unit are being pushed to their limits, while I thought they could used for single teaching of events. In January of 2025 David sent me another sketch which showed that we could use an Arduino Nano as a 13 output Node with the option for the 13 output to be taught a lot more depending on the end users requirement. We allowed for 40 Actions in total. This has now been added to the repository and is undergoing extensive testing now in April 2025. They will be seen to be powerful when used along side JMRI on my layout.
 
-- Arduino Nano clone ATmega328pb the [datasheet](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
+- Arduino Nano clone ATmega328p the [datasheet](hhttps://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf)
 - Arduino Nano sensor shield.
 - MCP2515 Can module.
 - SG90 servos.
