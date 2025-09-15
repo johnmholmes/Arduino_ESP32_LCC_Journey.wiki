@@ -1,6 +1,9 @@
 ## Page Updated 15th September 2025
 
 - The Nano R3 examples have been amended to use a config.h tab in the Arduino IDE. This allows for the two or three lines of code the end user will need to change from the examples provided.
+
+![config h](https://github.com/user-attachments/assets/ea3351b4-a54e-4a57-b01c-f2f100381e29)
+
 - There has been a name change from NoCan to Standalone. Also some example have been dropped as they had very little use.
 
 ----
