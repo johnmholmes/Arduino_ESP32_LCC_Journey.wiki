@@ -7,15 +7,15 @@
 
 ### Introduction
 
-While David's library offers lots of alternatives for hardware as in MCU choices and Can module choices. To help beginners I feel it is best to start of with a known platform to build up your experience with a new system. With David's help I choose the Arduino Nano and the MCP2515 to explore and document the journey.
+While David's library offers lots of alternatives for hardware as in MCU choices and Can module choices. To help beginners I feel it is best to start of with a known platform to build up your experience with a new system. With David's help I choose the Arduino Nano R3 and the MCP2515 to explore and document the journey.
 
 ### Why Arduino Nano
 
-While the Arduino Nano has been around nearly a decade and may become obsolete as MicroChip changes the production runs of the particular Atmel chip. They will still be around for a long time, or the form factor should be in my opinion. These items are readily available from various sources on the internet. I personally buy from Ali Express direct form China. The cost when I last purchased the equipment worked out about £6 for the MCU, shield, Can module, less the extra peripherals.
+While the Arduino Nano R3 has been around nearly a decade and recently had a new chip which will keep these in production for a long time. There is also a new model now available called the Arduino Nano R4. I am currently working with one of these which is still only available from the Arduino foundation. Hopefully soon the clones will become available at very reasonable cost savings. This will also allow for the same sensor shields to be used.
 
-These unit are being pushed to their limits, while I thought they could used for single teaching of events. In January of 2025 David sent me another sketch which showed that we could use an Arduino Nano as a 13 output Node with the option for the 13 output to be taught a lot more depending on the end users requirement. We allowed for 40 Actions in total. This has now been added to the repository and is undergoing extensive testing now in April 2025. They will be seen to be powerful when used along side JMRI on my layout.
+These Nano R3 unit are being pushed to their limits, while I thought they could used for single teaching of events. In January of 2025 David sent me another sketch which showed that we could use an Arduino Nano as a 13 output Node with the option for the 13 output to be taught a lot more depending on the end users requirement. We allowed for 40 Actions in total. This has now been added to the repository and is undergoing extensive testing now in April 2025. They will be seen to be powerful when used along side JMRI on my layout.
 
-- Arduino Nano clone ATmega328 the [datasheet](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
+- Arduino Nano clone ATmega328pb the [datasheet](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
 - Arduino Nano sensor shield.
 - MCP2515 Can module.
 - SG90 servos.
