@@ -1,4 +1,7 @@
-## Page Updated 3rd April 2025
+## Page Updated 15th September 2025
+
+- The Nano R3 examples have been amended to use a config.h tab in the Arduino IDE. This allows for the two or three lines of code the end user will need to change from the examples provided.
+- There has been a name change from NoCan to Standalone. Also some example have been dropped as they had very little use.
 
 ----
 
@@ -15,7 +18,7 @@ These unit are being pushed to their limits, while I thought they could used for
 - Arduino Nano clone ATmega328 the [datasheet](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
 - Arduino Nano sensor shield.
 - MCP2515 Can module.
-- 2 SG90 servos.
+- SG90 servos.
 - Various LEDs.
 - 330 ohm resistors.
 - Various button, or toggle switches.
@@ -30,7 +33,7 @@ MCP2515 Microchip [Datasheet](https://grobotronics.com/images/companies/1/MCP251
 
 TJA1050 [Datasheet](https://grobotronics.com/images/companies/1/TJA1050.pdf?1574684188594)
 
-The following are  pins used on the Arduino Nano in the 2 Servo 8 input / output sketch.
+The following are  pins used on the Arduino Nano in the 2 Servo 11 input / output sketch.
 
 - Pin 2 interrupts
 - Pin 10 CS SS (Slave Select) (used to select the slave device, also known as CS or Chip Select)
@@ -39,7 +42,7 @@ The following are  pins used on the Arduino Nano in the 2 Servo 8 input / output
 - Pin 13 SCK SCK (Serial Clock)
 - It will require a 5v pin
 - it will require a ground pin
-- Pins 4,5,6,7,A0,A1,A2,A3 are used for input & outputs
+- Pins 3,4,5,6,7,8,9,A0,A1,A2,A3 are used for input & outputs
 - Pins A4, & A5 are used for servos
 - Pins 0,1,2,A6, & A7 are not used in this series.
 
@@ -57,6 +60,10 @@ While the CANUSB4 can be supplied with 12 volts and ground via the connector. I 
 ### Nano Limitations!
 
 In my opinion The Nano is suitable for medium size layout which I class my home loft layout to be, at 24 foot x 23 foot with a 8 foot x 4 foot island section. As most of the heavy lifting will be done by a windows based PC running JMRI to control automation.
+
+### Time to Change Direction
+
+This may be the last time I update the Nano R3 examples.
 
 
 
