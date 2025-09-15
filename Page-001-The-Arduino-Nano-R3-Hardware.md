@@ -7,7 +7,7 @@
 
 ### Introduction
 
-While David's library offers lots of alternatives for hardware as in MCU choices and Can module choices. To help beginners I feel it is best to start of with a known platform to build up your experience with a new system. With David's help I choose the Arduino Nano R3 and the MCP2515 to explore and document the journey.
+While David's library offers lots of alternatives for hardware as in MCU choices and Can module choices. To help beginners I feel it is best to start of with a known platform to build up your experience with a new system. With David's help I choose the Arduino Nano R3 and the MCP2515 to explore and document the journey. This is not a good choice for people looking at building a large layout with more than 20 or 25 nodes. Due to the limited buffer size of the MCP2515. It maybe worth investigating the MCP2517 or 2518fd modules.
 
 ### Why Arduino Nano
 
@@ -15,7 +15,7 @@ While the Arduino Nano R3 has been around nearly a decade and recently had a new
 
 These Nano R3 unit are being pushed to their limits, while I thought they could used for single teaching of events. In January of 2025 David sent me another sketch which showed that we could use an Arduino Nano as a 13 output Node with the option for the 13 output to be taught a lot more depending on the end users requirement. We allowed for 40 Actions in total. This has now been added to the repository and is undergoing extensive testing now in April 2025. They will be seen to be powerful when used along side JMRI on my layout.
 
-- Arduino Nano clone ATmega328p the [datasheet](hhttps://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf)
+- Arduino Nano clone ATmega328p the [datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf)
 - Arduino Nano sensor shield.
 - MCP2515 Can module.
 - SG90 servos.
@@ -33,7 +33,7 @@ MCP2515 Microchip [Datasheet](https://grobotronics.com/images/companies/1/MCP251
 
 TJA1050 [Datasheet](https://grobotronics.com/images/companies/1/TJA1050.pdf?1574684188594)
 
-The following are  pins used on the Arduino Nano in the 2 Servo 11 input / output sketch.
+The following are  pins used on the Arduino Nano R3 in the 2 Servo 11 input / output sketch.
 
 - Pin 2 interrupts
 - Pin 10 CS SS (Slave Select) (used to select the slave device, also known as CS or Chip Select)
