@@ -45,6 +45,12 @@ Output consideration:
 
 ![mega pinout](https://github.com/user-attachments/assets/0778f2d9-f4b7-4fa3-8e38-4063e8aa8063)
 
+### PWM Pins
+
+- We have 16 PWM pins 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 44, 45, 46
+- Pin 2 we use for the SPI interrupt so that means we only have 15 available for our sketches.
+- For the fire effect we can only have 7 pairs which would be 3,4 _ 5,6 _ 7,8 _ 9,10 _ 11,12 _ 13,44 _ 45,46
+
 
 ### Sketch Examples
 
