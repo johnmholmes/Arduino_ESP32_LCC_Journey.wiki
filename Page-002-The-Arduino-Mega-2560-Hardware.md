@@ -1,4 +1,4 @@
-## Page updated 1st September 2025
+## Page updated 3rd October 2025
 
 ----
 
@@ -40,6 +40,11 @@ Output consideration:
   - This would require the same number of LEDs as the block detection.
 
 ----
+
+### Pinout
+
+![mega pinout](https://github.com/user-attachments/assets/0778f2d9-f4b7-4fa3-8e38-4063e8aa8063)
+
 
 ### Sketch Examples
 
