@@ -49,7 +49,7 @@ Output consideration:
 
 - We have 16 PWM pins 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 44, 45, 46
 - Pin 2 we use for the SPI interrupt so that means we only have 15 available for our sketches.
-- For the fire effect we can only have 7 pairs which would be 3,4 _ 5,6 _ 7,8 _ 9,10 _ 11,12 _ 13,44 _ 45,46
+- For the fire effect current sketch uses two Pins. In the future sketch I will look at dropping this to one pin instead. and add a separate segment in the CDI.
 
 
 ### Sketch Examples
@@ -57,6 +57,8 @@ Output consideration:
 - 48 I/O example
 - 63 output example
 - 63 input example
+
+- 24 input and 24 output is currently being tested and can be seen in the latest YouTube video.
 
 Each of these examples offer me a wide range of user cases. At this stage I am testing them with a USB lead using Grid Connect Adapter. I can make the MCP2515 example available now. However I am looking at using the MCP2518FD module to improve buffering.
 
