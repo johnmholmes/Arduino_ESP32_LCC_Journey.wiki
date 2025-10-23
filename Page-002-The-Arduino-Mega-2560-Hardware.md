@@ -8,6 +8,8 @@ As I expand the LCC network on my layout, I need to focus on developing the main
 
 Pin Considerations:
 
+<img width="707" height="512" alt="Screenshot 2025-10-23 193833" src="https://github.com/user-attachments/assets/1b7bf8af-5543-4864-bff6-008c271dd3f8" />
+
 - We need 7 connections for the MCP2515 Can module. 
 - Pin 53 CS (chip select)
 - Pin 52 SCK (clock)
