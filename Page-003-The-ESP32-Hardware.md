@@ -36,7 +36,7 @@ July 2025 had seen some progress on developing the ESP32 using the Can Transceiv
 
 - This does mean I may offer extra servos versions of the sketch in the near future.
 
-####JMRI Screen Grabs
+#### JMRI Screen Grabs
 
 Here you can see the change that allows you to set the time for the servo current position EEPROM saves. The value of 190 give approximately 30 minutes. Which is only recorded if the servo is now in a different position since the last time value check. 
 - This value should give you over 5 years of continues use of the Node.
