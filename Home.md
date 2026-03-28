@@ -1,6 +1,4 @@
-## Wiki Updated 26th December 2025
-
-Started to document the Loft layout Block detection on page 14 of this Wiki.
+## Wiki Updated 28th March 2026
 
 ----
 
@@ -8,11 +6,9 @@ Started to document the Loft layout Block detection on page 14 of this Wiki.
 
 Welcome to My Arduino Nano/ Mega / ESP32 LCC Journey
 
-After experimenting with CAN Bus and the CBUS protocol using an Arduino Nano paired with the MCP2515 CAN module, I discovered the OpenLCB_Single_Thread library available in the Arduino IDE library manager. At the time, the library was at version 0.0.2. Intrigued by its potential, I decided to give it a try.
+So after two years of experimenting, it has reached the stage at which I must now finalise my choices of nodes for my loft layout. To ensure the best possible out come, I will be using the ESP32 Wroom 32 for the micro-controller. I will also attach either a single MCP23017 or two depending on the particular locations requirements. I will use the SN65VHD230 transceiver module also.
 
-However, I quickly encountered issues with my setup. To address these challenges, I reached out to Dr. David Harris, the library’s current maintainer. Dr Harris kindly agreed to investigate the issue I was experiencing. A few months later, I followed up with him and learned that he had been working on a new release featuring a variety of sketches tailored for different devices.
-
-I specifically requested a simple Arduino Nano sketch that could control two servos while providing 8 input or output options. Within a few days, Dr. Harris shared a sketch for me to test. Although the sketch was still in its early development stages, I could already see its great potential.
+I will be using the base sketch that David Harris created for me with minor tweaks to suit my hardware.
 
 ----
 
@@ -26,55 +22,22 @@ The layout was originally set up using Arduinos mimicking commercial CMRI nodes.
 
 I was particularly drawn to the ability to use CAN Bus with the Arduino system, which offered certain features I couldn’t easily replicate using CMRI. As a result, the latest version of the layout now operates with two distinct control buses.
 
-----
+-----
 
-### Bug report email
+### Bug Reporting
 
-johnmarkholmes.jh@gmail.com
-
-----
-
-#### Why the excitement
-
-After the first few days of using the example supplied I quickly realised just how powerful a sketch this was. It could be used with very little knowledge of C/C++ programming. It also offered an expandable platform that you could build on with the addition of the MCP2515 Can module. I am still exploring how far I can take this, which will continue into 2025.
-
-While it was initially meant for just working two turnouts and some signals on my layout. With the sketch being developed with more features I became a wear this was capable of controlling various animations on my layout.
+[johnmarkholmes.jh@gmail.com](mailto:johnmarkholmes.jh@gmail.com)
 
 ----
 
-#### My Role in the Project
+### Prerequisites
 
-In this project, I have taken on the role of testing various sketches and providing suggestions for their improvement. Along the way, I’ve also been learning how to create simple modules, some of which have been incorporated into the main library.
-
-Additionally, I manage the creation of YouTube videos to promote the work that David and I are doing. These videos aim to showcase the project’s progress and help others get started with it. I also develop alternative, pre-made sketches tailored to specific microcontroller units (MCUs). These ready-to-use sketches enable the public to download them and follow a few simple steps to set up their own modules.
-
-To make the process more accessible, all necessary steps and documentation will be included in the repository’s Wiki.
-
-----
-
-#### Prerequisites
 
 Before using my examples, you’ll need to install the updated OpenLCB_Single_Thread library, as David has been actively enhancing it. This library contains many of the essential files required for LCC nodes to function properly. Additionally, ensure you have the latest release of JMRI, which is necessary for configuring the modules.
 
 To stay updated on our progress, I recommend checking out my LCC playlist on YouTube
 
-[YouTube LCC Playlist](https://studio.youtube.com/playlist/PL2Mz1GBib5At-XhSuIbOVxOFNjhXl8YUz)
-
-----
-
-#### Testing of sketches
-
-The various sketches you can find here in the repository are made possible thanks to the collaboration of David Harris, while I learn more skills to be able to create my own design of software. 
-
----- 
-
-#### Wiki Pages
-
-Please be mindful that this is a work in progress, so page may get changed to make the guide flow better in the future.
-
-#### Choosing The Hardware
-
-While I started this expecting to just use the Arduino Nano, I feel as I have progressed along the journey I will need 3 different MCU's for my loft layout. Depending on your needs, you will need an understanding of each nodes strengths and weakness will be required. I will start to add this to the readme for each sketch over April and May 2025.
+[LCC (Layout command control) DIY Nodes](https://www.youtube.com/playlist?list=PL2Mz1GBib5At-XhSuIbOVxOFNjhXl8YUz)
 
 
 
