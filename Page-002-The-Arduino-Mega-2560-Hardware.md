@@ -1,4 +1,10 @@
-## Page updated 3rd October 2025
+## Page updated 28th March 2026
+
+- The Arduino Mega examples have now be archived as I will not be taking them any further, I will leave this page here as it was part of the original journey.
+
+----
+
+### Archived examples
 
 ----
 
