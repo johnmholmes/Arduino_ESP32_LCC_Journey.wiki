@@ -1,4 +1,10 @@
-## Page Updated 15th September 2025
+## Page Updated 28th March 2026
+
+- The Arduino Nano examples have now be archived as I will not be taking them any further, I will leave this page here as it was part of the original journey.
+
+----
+
+### Archived examples
 
 - The Nano R3 examples have been amended to use a config.h tab in the Arduino IDE. This allows for the two or three lines of code the end user will need to change from the examples provided.
 
