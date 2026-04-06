@@ -1,4 +1,4 @@
-## Page Updated 5 August 2025
+## Page Updated 6 April 2026
 
 ### Introduction
 
@@ -29,10 +29,10 @@ July 2025 had seen some progress on developing the ESP32 using the Can Transceiv
 - We have had to change the pins we had originally used for the Can transceiver, as we need to gain access to the i2c pins.
 - This sketch is being tested and may have bugs
 - The sketch also allow for you to alter the time between the EEPROM rewrites for the current servo positions.
-- Servos use pins 25 and 33.
-- Input/outputs use pins 14,27,26,32,15,4,16,23
+- Servos use pins 32 and 33.
+- Input/outputs use pins 16,17,18,19,14,27,26,25
 
-![Screenshot 2025-05-24 183545](https://github.com/user-attachments/assets/0639ca28-9610-4a79-bcb7-89de40ec9ffe)
+![Screenshot 2026-04-06 222247](https://github.com/user-attachments/assets/74455eb6-fc65-49e0-9484-70867a27eddd)
 
 - This does mean I may offer extra servos versions of the sketch in the near future.
 
