@@ -1,8 +1,8 @@
-## Page Updated 6 April 2026
+## Page Updated 18 April 2026
 
 ### Introduction
 
-While the Arduino Nano maybe able to cope with smaller layouts with less modules on the Can Bus. I decided to investigate the ESP32 as this is a much better suited MCU. it has built in Can and only needs two pins to connect a transceiver chip to the Can Bus network, I am using the SN65hvd230. The ESP32  runs faster and has more memory. It also can be used with the MCP2515 or MCP2518fd modules over SPI but needs more pins to be allocated.
+I decided to investigate the ESP32 as this is a much better suited MCU. it has built in Can and only needs two pins to connect a transceiver chip to the Can Bus network, I am using the SN65hvd230. The ESP32  runs faster and has more memory. It also can be used with the MCP2515 or MCP2518fd modules over SPI but needs more pins to be allocated.
 
 - For people looking at using either the ESP32 or the Pi Pico using the built in Can controllers. Please be advised many of the transceiver modules being sold come with a 120 ohm resistor installed across the Can H & L terminals, Which means your Can Bus will end up running below the advised 60 ohms.
 - This includes the M5Stack Mini Can and I know there are other Can transceiver the same.
@@ -16,9 +16,8 @@ While the Arduino Nano maybe able to cope with smaller layouts with less modules
 
 This is the shield I will be using to allow me to connect various peripherals to the ESP 32.
 
-- Note the red arrow this jumper allows you to chose the voltage on the V rail. The options are 5 volt or 3.3 volt. I use the 3.3 volt to ensure we do not overload the GPIO pins in error.
-- Now here is a word of caution you will no doubt think the SG90 require 4.8 volts to 7 volts to work. Under various test we have found that some seem to be happy to work at 3.3 volts. This has been tried using a variable power supply and we did not notice any significant speed or torque loss. I have tried a number of different brands from AliExpress so far which have worked for me. My guess is we do not really know what chips the manufactures are using for the devices.
-- More testing is required to see if we can see any possible noise being picked up from other electrical interference form our model railway.
+- Note the red arrow this jumper allows you to change the voltage on the V rail. The options are 5 volt or 3.3 volt. I use the 3.3 volt to ensure we do not overload the GPIO pins in error, also to protect the SN65VHD230 transceiver module.
+- Now here is a word of caution you will no doubt think the SG90 require 4.8 volts to 7 volts to work. Under various test we have found that some seem to be happy to work at 3.3 volts. This has been tried using a variable power supply and we did not notice any significant speed or torque loss. I have tried a number of different brands from AliExpress so far which have worked for me. My guess is we do not really know what chips the manufactures are using for the devices. However there maybe an issue with noise induction due to the reduced voltage. More testing is required to see if we can see any possible noise being picked up from other electrical interference form our model railway.
 
 ![lawl](https://github.com/user-attachments/assets/6d9b35da-5fbd-47f2-81f6-87b25ccc4f4d)
 
