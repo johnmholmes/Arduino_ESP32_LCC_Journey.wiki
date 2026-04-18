@@ -1,14 +1,12 @@
-## Wiki Updated 28th March 2026
+## Page updated 18 April 2026
 
-----
+### Welcome to My DIY LCC/OpenLCB Journey
 
-### Introduction
 
-Welcome to My Arduino Nano/ Mega / ESP32 LCC Journey
+It is important for people finding this repository to understand, these examples are not final products in anyway. I am not a professional programmer or a electronic hardware professional. While I try to make sure I follow best practise. I am very happy for people to offer any suggestions or corrections they feel are needed.
 
-So after two years of experimenting, it has reached the stage at which I must now finalise my choices of nodes for my loft layout. To ensure the best possible out come, I will be using the ESP32 Wroom 32 for the micro-controller. I will also attach either a single MCP23017 or two depending on the particular locations requirements. I will use the SN65VHD230 transceiver module also.
 
-I will be using the base sketch that David Harris created for me with minor tweaks to suit my hardware.
+So starting the journey in 2024 and after two years of experimenting, I have reached the stage at which I must now finalise my choices of nodes for my loft layout. I have decided to use the ESP32 Wroom 32 (30 pin version) for the micro-controller. While the Wroom is marked by Espressif marks this as not suitable for new projects. Most Wroom seem to be coming with a later version of the chip. For Can Bus connection I will be using the SN65VHD230 transceiver module. to allow for extra I/O connections I will use the MCP23017 modules. The sketch is built on Dr David Harris 2 Servo 8 I/O sketch, which I have made minor tweaks to suit my layout needs.
 
 ----
 
@@ -35,7 +33,7 @@ I was particularly drawn to the ability to use CAN Bus with the Arduino system, 
 
 Before using my examples, you’ll need to install the updated OpenLCB_Single_Thread library, as David has been actively enhancing it. This library contains many of the essential files required for LCC nodes to function properly. Additionally, ensure you have the latest release of JMRI, which is necessary for configuring the modules.
 
-To stay updated on our progress, I recommend checking out my LCC playlist on YouTube
+To stay updated on our progress, I recommend checking out my LCC playlist on my YouTube Channel
 
 [LCC (Layout command control) DIY Nodes](https://www.youtube.com/playlist?list=PL2Mz1GBib5At-XhSuIbOVxOFNjhXl8YUz)
 
