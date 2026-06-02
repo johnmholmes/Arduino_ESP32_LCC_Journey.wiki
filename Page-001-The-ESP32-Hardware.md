@@ -12,14 +12,14 @@ Since switching to the ESP32, I have also relocated the CAN RX and TX pins. This
 
 These are final pin allocations on the standard Node from this repository.
 
-### Can Bus
+#### Can Bus
 
 The SN65VHD230 comes with a 120 Termination resistor on board, These need to be removed so you only have one 120 ohm resistor at each and of the bus.
 
 * Can RX Pin D15 to RX pin on the Can module.
 * Can TX Pin D2 to TX pin on the Can module.
 
-### i2c 
+#### i2c 
 
 The ESP32 Dev 1 uses two pins for the i2c There two sets of pins for i2c on the sensor shield I use.
 
@@ -27,7 +27,7 @@ The ESP32 Dev 1 uses two pins for the i2c There two sets of pins for i2c on the 
 * SCL pin is Pin D22.
 * We use 3.3 volts from the shields and GND.
 
-### Native Servos
+#### Native Servos
 
 The current firmware supports two servos, with the possibility of expanding this number in the future.
 Important note on power: SG90 and MG90 servos must be powered from a 5V supply, not the 3.3V rail from the shield. The shield’s voltage regulator is only capable of supplying up to 800 mA. Since servos can draw significantly more current (especially during start-up or under load), powering them directly from the shield may cause voltage drops and brownouts on the ESP32.
@@ -35,7 +35,7 @@ Important note on power: SG90 and MG90 servos must be powered from a 5V supply, 
 * Servo 1 is on Pin D32.
 * Servo 2 is on Pin D33.
 
-### 8 Native IO
+#### 8 Native IO
 
 The firmware allows for 8 pins to be configure as either inputs or outputs with different functionality. These are split with 4 on the lefthand side of the shield and 4 on the righthand side.
 
