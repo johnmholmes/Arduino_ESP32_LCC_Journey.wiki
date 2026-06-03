@@ -2,7 +2,7 @@
 
 Please come back in the next few days as I produce the new details.
 
-### Introduction
+## Introduction
 
 I have selected the ESP32 Dev 1 as the main microcontroller and the SN65VHD230 as the CAN transceiver.
 With this decision made, I’ve started adding the new nodes to the layout. The current firmware version for this node is ESP32 Gen3_2servo24IO_frog_v2. It uses an MCP23017 16-channel I/O expander to provide additional GPIO.
@@ -50,6 +50,20 @@ Right pins
 * Pin D27
 * Pin D26
 * Pin D25
+
+## Suggested Hardware To Use
+
+There are a lot of ESP32 variants available which this software could be adapted to work with. However I would recommend the following items to achieve a positive experience when you start off.
+
+### ESP32 DEV 1 Sensor shield
+
+These shield make it easy to break out the various general purpose inputs and outputs. It allows for various ways to power the ESP32 from either USB leads at 5 volts, or by the 2.1 power jack this requires from 6 or 7 volts to a maximum of 12 to 16 volts depending on the manufactures specifications. As I mentioned above it does have a maximum current output of about 800 milliamps. So you need to consider how you will power the various sensors, or servo. 
+
+<img width="675" height="532" alt="Dev 1 shield" src="https://github.com/user-attachments/assets/ebc71404-9155-48bb-bc5a-def18e80ed20" />
+
+* The yellow jumper is import to take note of its position before using the device. It allows for the V rail on the 3 way header for the end user to set this as either 3.3 volts or 5 volts.
+* The ESP32s GPIO are 3.3 volt tolerant only so using 5 volts will cause damage to you ESP32 pin.
+* Just behind the 2.1 power jack you can see the 2 rows of 4 Dupont headers marked D22,D21,VCC,and Ground. This is what we use to breakout the i2c for our MCP23017 GPIO expander. 
 
 
 
