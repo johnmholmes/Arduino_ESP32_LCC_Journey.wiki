@@ -4,11 +4,11 @@ Please come back in the next few days as I produce the new details.
 
 ## Introduction
 
-I have selected the ESP32 Dev 1 as the main microcontroller and the SN65VHD230 as the CAN transceiver.
+I have selected the ESP32 Dev 1 30 pin, as the main microcontroller and the SN65VHD230 as the CAN transceiver.
 With this decision made, I’ve started adding the new nodes to the layout. The current firmware version for this node is ESP32 Gen3_2servo24IO_frog_v2. It uses an MCP23017 16-channel I/O expander to provide additional GPIO.
 Since switching to the ESP32, I have also relocated the CAN RX and TX pins. This change was made to improve accessibility and simplify wiring to the eight native ESP32 I/O pins.
 
-### Pin Alocations
+### Pin Allocations
 
 These are final pin allocations on the standard Node from this repository.
 
