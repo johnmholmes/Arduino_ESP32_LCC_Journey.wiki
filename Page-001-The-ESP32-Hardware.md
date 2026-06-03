@@ -4,9 +4,9 @@ Please come back in the next few days as I produce the new details.
 
 ## Introduction
 
-I have selected the ESP32 Dev 1 30 pin, as the main microcontroller and the SN65VHD230 as the CAN transceiver.
+I have selected the ESP32 Devkit 1 30 pin, as the main microcontroller and the SN65VHD230 as the CAN transceiver.
 With this decision made, I’ve started adding the new nodes to the layout. The current firmware version for this node is ESP32 Gen3_2servo24IO_frog_v2. It uses an MCP23017 16-channel I/O expander to provide additional GPIO.
-Since switching to the ESP32, I have also relocated the CAN RX and TX pins. This change was made to improve accessibility and simplify wiring to the eight native ESP32 I/O pins.
+Since switching to the ESP32, I have also relocated the CAN RX and TX pins. This change was made to improve accessibility and simplify wiring to the eight native ESP32 I/O pins. While you could use the 2servo8IO sketch this has limited functionality compared to the Gen3 sketch with minimal cost increase.
 
 ### Pin Allocations
 
@@ -54,6 +54,23 @@ Right pins
 ## Suggested Hardware To Use
 
 There are a lot of ESP32 variants available which this software could be adapted to work with. However I would recommend the following items to achieve a positive experience when you start off.
+
+### ESP32 DevKit 1
+
+This is sometime called the ESP32 Wroom but the newer versions are using a later chip which should still be around for the next few years. It also comes with various USB lead connections. The ESP32 DevKit V1 typically uses either the Silicon Labs CP2102 or the WCH CH340 as its USB-to-UART bridge chip. This chip is responsible for translating USB signals to serial communication for uploading code and serial monitoring.
+
+* The are a number of bootstrap pins, however we have worked the sketch so these do not effect the ESP32 boot up sequence.
+* It is important to understand the GPIO pins have a maximum current source of around 20 milliamps. So driving LEDs you will need to add a current limiting resistor to aim well below this figure.
+* We use the built in Can controller for our Nodes, however we may add WiFi versions later on. WiFi does have the possibility of missing events so needs careful consideration when using it.
+
+#### CH340 version
+
+<img width="502" height="436" alt="ch340 version" src="https://github.com/user-attachments/assets/58d69846-7a1c-4d69-b1f1-a65fc4548688" />
+
+#### CP2102 version
+
+<img width="1283" height="691" alt="cp2101 version" src="https://github.com/user-attachments/assets/988ddfb3-a65b-4aaa-8dd1-1810238e60a7" />
+
 
 ### ESP32 DEV 1 Sensor shield
 
