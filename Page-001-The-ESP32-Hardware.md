@@ -53,7 +53,9 @@ Right pins
 
 ## Suggested Hardware To Use
 
-There are a lot of ESP32 variants available which this software could be adapted to work with. However I would recommend the following items to achieve a positive experience when you start off.
+There are a lot of ESP32 variants available which this software could be adapted to work with. However I would recommend the following items to achieve a positive experience when you start off. Here is my current hardware for this Node.
+
+<img width="502" height="436" alt="rFiGc" src="https://github.com/user-attachments/assets/f86de3bb-de53-4ae3-a45b-08180c7dfcff" />
 
 ### ESP32 DevKit 1
 
@@ -69,14 +71,14 @@ This is sometime called the ESP32 Wroom but the newer versions are using a later
 
 #### CP2102 version
 
-<img width="1283" height="691" alt="cp2101 version" src="https://github.com/user-attachments/assets/988ddfb3-a65b-4aaa-8dd1-1810238e60a7" />
+<img width="502" height="436" alt="cp2101 version" src="https://github.com/user-attachments/assets/988ddfb3-a65b-4aaa-8dd1-1810238e60a7" />
 
 
 ### ESP32 DEV 1 Sensor shield
 
 These shield make it easy to break out the various general purpose inputs and outputs. It allows for various ways to power the ESP32 from either USB leads at 5 volts, or by the 2.1 power jack this requires from 6 or 7 volts to a maximum of 12 to 16 volts depending on the manufactures specifications. As I mentioned above it does have a maximum current output of about 800 milliamps. So you need to consider how you will power the various sensors, or servo. 
 
-<img width="675" height="532" alt="Dev 1 shield" src="https://github.com/user-attachments/assets/ebc71404-9155-48bb-bc5a-def18e80ed20" />
+<img width="502" height="436" alt="Dev 1 shield" src="https://github.com/user-attachments/assets/ebc71404-9155-48bb-bc5a-def18e80ed20" />
 
 * The yellow jumper is import to take note of its position before using the device. It allows for the V rail on the 3 way header for the end user to set this as either 3.3 volts or 5 volts.
 * The ESP32s GPIO are 3.3 volt tolerant only so using 5 volts will cause damage to you ESP32 pin.
