@@ -10,7 +10,9 @@ Since switching to the ESP32, I have also relocated the CAN RX and TX pins. This
 
 ### Pin Allocations
 
-These are final pin allocations on the standard Node from this repository.
+These are pin allocations on this Node.
+
+<img width="1147" height="621" alt="pinout" src="https://github.com/user-attachments/assets/6d1d3c5c-6551-4359-97f8-2cfeaed4eec4" />
 
 #### Can Bus
 
@@ -19,13 +21,17 @@ The SN65VHD230 comes with a 120 Termination resistor on board, These need to be 
 * Can RX Pin D15 to RX pin on the Can module.
 * Can TX Pin D2 to TX pin on the Can module.
 
+<img width="693" height="435" alt="sn65vhd230" src="https://github.com/user-attachments/assets/e4a8ec16-cd54-463a-b546-fb9e7ffcfb18" />
+
 #### i2c 
 
-The ESP32 Dev 1 uses two pins for the i2c There two sets of pins for i2c on the sensor shield I use.
+The ESP32 Dev 1 uses two pins for the i2c There are two rows of pins for i2c on the sensor shield I use.
 
 * SDA pin is Pin D21.
 * SCL pin is Pin D22.
 * We use 3.3 volts from the shields and GND.
+
+<img width="663" height="652" alt="i2c   Can connections" src="https://github.com/user-attachments/assets/025cf30a-af54-4a18-b4d1-8ec6d7319da8" />
 
 #### Native Servos
 
