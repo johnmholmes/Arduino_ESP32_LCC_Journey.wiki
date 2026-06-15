@@ -35,11 +35,11 @@ The ESP32 Dev 1 uses two pins for the i2c There are two rows of pins for i2c on 
 
 #### Native Servos
 
-The current firmware supports two servos, with the possibility of expanding this number in the future.
-Important note on power: SG90 and MG90 servos must be powered from a 5V supply, not the 3.3V rail from the shield. The shield’s voltage regulator is only capable of supplying up to 800 mA. Since servos can draw significantly more current (especially during start-up or under load), powering them directly from the shield may cause voltage drops and brownouts on the ESP32.
+These can be used for turnouts if frog switching is not required, later version may off this feature. They can be used for simple animation that requires approximately 180 degrees of movement with 3 pre-set positions. There speed is limited to one speed for both servo.
 
-* Servo 1 is on Pin D32.
-* Servo 2 is on Pin D33.
+Pin used on the shield for servo 1 is D32 this goes to the normally orange or white wire from the servo.  Servo 2 uses pin D33. The servos require a separate 5 volt 2 amp power supply to ensure proper servo movement and avoid noise being picked up from the DC or DCC track.  Servo wires if they have to cross the track should be crossed as close to 90 degrees as possible. Also servo leads should be limited to a maximum length of approximately 60 cm.
+
+If there is interest I could expand the number of servo to 4.
 
 #### 8 Native IO
 
