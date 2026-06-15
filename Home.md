@@ -28,13 +28,17 @@ While LCC will work without a PC once the nodes have been configured, I plan to 
 
 #### PC to Can Bus Interface.
 
-I am currently using the MERG Canusb4 to allow me to talk to all of the nodes over the Can network. There are a number of commercial alternative solutions which do have the RJ45 connectors. (WIP)
+I am currently using the MERG Canusb4 to allow me to talk to all of the nodes over the Can bus network. These cost around £13 plus postage, You do need to join MERG to be able to purchase see the MERG website for details. https://merg.org.uk
+
+ - There are a number of commercial alternative solutions which do have the RJ45 connectors. (WIP)
 
 #### Spot Detection
 
 I will use Infrared module detectors for spot detection, because the layout is in the loft I do not suffer from stray sun light effecting the IR sensors. These will get covered in a later page showing how I set them up within JMRI.
 
 #### Block Detection
+
+I use the MERG current block detectors as these kits are available at a competitive price.
 
 -----
 
