@@ -5,7 +5,7 @@
 ### Welcome to My DIY LCC/OpenLCB Journey
 
 
- -It is important for people finding this repository to understand, these examples are not final products in anyway. 
+ - It is important for people finding this repository to understand, these examples are not final products in anyway. 
 
  - While they work for me you use them at your own risk. Care when working with electronic components is required. Reading datasheets is advisable to avoid damaging them. I am not a professional programmer or a electronic hardware professional. While I try to make sure I follow best practise. I am very happy for people to offer any suggestions or corrections they feel are needed.
 
