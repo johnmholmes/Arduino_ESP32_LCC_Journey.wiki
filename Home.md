@@ -30,7 +30,9 @@ While LCC will work without a PC once the nodes have been configured, I plan to 
 
 I am currently using the MERG Canusb4 to allow me to talk to all of the nodes over the Can bus network. These cost around £13 plus postage, You do need to join MERG to be able to purchase see the MERG website for details. https://merg.org.uk
 
- - There are a number of commercial alternative solutions which do have the RJ45 connectors. (WIP)
+ - There are a number of commercial solutions which do have the RJ45 connectors. 
+ - Sprog LCC https://www.sprog-dcc.co.uk/lcc
+ - RRC curKits https://www.rr-cirkits.com/
 
 #### Spot Detection
 
