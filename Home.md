@@ -5,7 +5,9 @@
 ### Welcome to My DIY LCC/OpenLCB Journey
 
 
-It is important for people finding this repository to understand, these examples are not final products in anyway. While they work for me you use them at your own risk. Care when working with electronic components is required. Reading datasheets is advisable to avoid damaging them. I am not a professional programmer or a electronic hardware professional. While I try to make sure I follow best practise. I am very happy for people to offer any suggestions or corrections they feel are needed.
+ -It is important for people finding this repository to understand, these examples are not final products in anyway. 
+
+ - While they work for me you use them at your own risk. Care when working with electronic components is required. Reading datasheets is advisable to avoid damaging them. I am not a professional programmer or a electronic hardware professional. While I try to make sure I follow best practise. I am very happy for people to offer any suggestions or corrections they feel are needed.
 
 
 So starting the journey in 2024 and after two years of experimenting, I have reached the stage at which I must now finalise my choices of nodes for my loft layout. I have decided to use the ESP32 Wroom 32 (30 pin version) for the micro-controller. While the Wroom is marked by Espressif marks this as not suitable for new projects. Most Wroom seem to be coming with a later version of the chip. For Can Bus connection I will be using the SN65VHD230 transceiver module. to allow for extra I/O connections I will use the MCP23017 modules. The sketch is built on Dr David Harris 2 Servo 8 I/O sketch, which I have made minor tweaks to suit my layout needs.
